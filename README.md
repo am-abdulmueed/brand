@@ -6,7 +6,7 @@
 # PluginStream brand assets
 
 Badges, banners and launcher icon previews for [PluginStream](https://pluginstream.pages.dev), generated from config and served from one place:
-**<https://am-abdulmueed.github.io/Brand/v1/>**. Browse them all, with copy-ready snippets, in the gallery at **<https://am-abdulmueed.github.io/Brand/>**.
+**https://am-abdulmueed.github.io/Brand/v1/**. Browse them all, with copy-ready snippets, in the gallery at **https://am-abdulmueed.github.io/Brand/**.
 
 <p>
 <a href="https://github.com/am-abdulmueed/PluginStream/releases/latest"><picture><source media="(prefers-color-scheme: dark)" srcset="https://am-abdulmueed.github.io/Brand/v1/badges/pill/get-github-dark.svg"><img alt="Get it on GitHub" src="https://am-abdulmueed.github.io/Brand/v1/badges/pill/get-github-light.svg" height="60"></picture></a>
@@ -14,16 +14,16 @@ Badges, banners and launcher icon previews for [PluginStream](https://pluginstre
 <a href="https://pluginstream.pages.dev/tv.html"><picture><source media="(prefers-color-scheme: dark)" srcset="https://am-abdulmueed.github.io/Brand/v1/badges/pill/get-tv-dark.svg"><img alt="Download for Android TV" src="https://am-abdulmueed.github.io/Brand/v1/badges/pill/get-tv-light.svg" height="60"></picture></a>
 </p>
 
-| Folder                                 | What                                                       | Size                   |
-| -------------------------------------- | ---------------------------------------------------------- | ---------------------- |
-| [`v1/badges/pill/`](v1/badges/pill)    | Download and call-to-action buttons                        | 60px high              |
-| [`v1/badges/split/`](v1/badges/split)  | Info chips, the shields.io replacement                     | 32px high              |
-| [`v1/badges/tile/`](v1/badges/tile)    | Project tiles for the GitHub profile and website           | 152 × 152              |
-| [`v1/banners/`](v1/banners)            | README banners, plus social previews (`-social-*.png`)     | 1280 × 420, 1280 × 640 |
-| [`v1/icons/`](v1/icons)                | Launcher icon previews, SVG and 512px PNG                  | 108dp canvas           |
-| [`v1/stars/`](v1/stars)                | Star history chart, updated daily                          | 960 × 460              |
-| [`v1/manifest.json`](v1/manifest.json) | Index of every file: kind, id, theme, size, alt text, link |                        |
-| [`originals/`](originals)              | The original 48px launcher icons this kit was built from   | 48 × 48                |
+| Folder | What | Size |
+| --- | --- | --- |
+| [`v1/badges/pill/`](v1/badges/pill) | Download and call-to-action buttons | 60px high |
+| [`v1/badges/split/`](v1/badges/split) | Info chips, the shields.io replacement | 32px high |
+| [`v1/badges/tile/`](v1/badges/tile) | Project tiles for the GitHub profile and website | 152 × 152 |
+| [`v1/banners/`](v1/banners) | README banners, plus social previews (`-social-*.png`) | 1280 × 420, 1280 × 640 |
+| [`v1/icons/`](v1/icons) | Launcher icon previews, SVG and 512px PNG | 108dp canvas |
+| [`v1/stars/`](v1/stars) | Star history chart, updated daily | 960 × 460 |
+| [`v1/manifest.json`](v1/manifest.json) | Index of every file: kind, id, theme, size, alt text, link | |
+| [`originals/`](originals) | The original 48px launcher icons this kit was built from | 48 × 48 |
 
 Every badge and banner comes as `<id>-light.svg` and `<id>-dark.svg`, and some also as `<id>-light-animated.svg` / `<id>-dark-animated.svg`.
 Text is outlined into paths, so the files look the same everywhere and need no fonts.
@@ -32,17 +32,17 @@ Text is outlined into paths, so the files look the same everywhere and need no f
 
 <img alt="All PluginStream launcher icons at a glance" src="PluginStream-icons-sheet.png" width="100%">
 
-| id                     | Name          | Notes                                               |
-| ---------------------- | ------------- | --------------------------------------------------- |
-| `ps_main`              | PS Classic    | **Main icon.** White PS monogram on navy.           |
-| `neon_play`            | Neon Play     | Double-outline neon play mark on black.             |
-| `bolt`                 | Bolt          | Black lightning bolt on white.                      |
-| `expressive_scallop`   | Scallop       | Cyan scallop, dark PS.                              |
-| `expressive_play`      | Sunny Play    | Cyan sunny shape with a play mark on navy.          |
-| `expressive_amoled`    | Night Cookie  | Pure black background, PS cut out of a cyan cookie. |
-| `expressive_oval`      | Oval          | White oval on cyan.                                 |
-| `expressive_pillshape` | Pill          | Cyan capsule on near-white.                         |
-| `expressive_sunset`    | Sunset Clover | Warm orange alternate.                              |
+| id | Name | Notes |
+| --- | --- | --- |
+| `ps_main` | PS Classic | **Main icon.** White PS monogram on navy. |
+| `neon_play` | Neon Play | Double-outline neon play mark on black. |
+| `bolt` | Bolt | Black lightning bolt on white. |
+| `expressive_scallop` | Scallop | Cyan scallop, dark PS. |
+| `expressive_play` | Sunny Play | Cyan sunny shape with a play mark on navy. |
+| `expressive_amoled` | Night Cookie | Pure black background, PS cut out of a cyan cookie. |
+| `expressive_oval` | Oval | White oval on cyan. |
+| `expressive_pillshape` | Pill | Cyan capsule on near-white. |
+| `expressive_sunset` | Sunset Clover | Warm orange alternate. |
 
 Each one also has a `_nightly` version. Generate the full Android resources (adaptive icon XML, monochrome layer for themed icons, colors and `activity-alias` snippet) with:
 
