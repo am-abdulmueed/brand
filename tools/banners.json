@@ -1,0 +1,156 @@
+[
+ {
+  "id": "pluginstream-android",
+  "title": "PluginStream",
+  "tagline": [
+   "Extension-based streaming client",
+   "for Android phones and tablets."
+  ],
+  "chips": [
+   "Open source",
+   "Plugin-based",
+   "Ad-free app"
+  ],
+  "features": [
+   {
+    "icon": "ms:play_arrow",
+    "shape": "cookie9",
+    "role": "primary",
+    "r": 112,
+    "dx": 0,
+    "dy": 18,
+    "spin": 50
+   },
+   {
+    "icon": "ms:extension",
+    "shape": "clover4",
+    "role": "tertiary",
+    "r": 66,
+    "dx": 150,
+    "dy": -100,
+    "spin": 36
+   },
+   {
+    "icon": "ms:cast",
+    "shape": "sunny",
+    "role": "neutral",
+    "r": 58,
+    "dx": 158,
+    "dy": 118,
+    "spin": 44
+   },
+   {
+    "icon": "ms:download",
+    "shape": "flower",
+    "role": "secondary",
+    "r": 48,
+    "dx": -150,
+    "dy": -112,
+    "spin": 30
+   }
+  ]
+ },
+ {
+  "id": "pluginstream-tv",
+  "title": "PluginStream TV",
+  "tagline": [
+   "Extension-based streaming client",
+   "built for the big screen."
+  ],
+  "chips": [
+   "Android TV",
+   "Open source",
+   "Plugin-based"
+  ],
+  "features": [
+   {
+    "icon": "ms:tv",
+    "shape": "cookie9",
+    "role": "primary",
+    "r": 112,
+    "dx": 0,
+    "dy": 18,
+    "spin": 50
+   },
+   {
+    "icon": "ms:extension",
+    "shape": "clover4",
+    "role": "tertiary",
+    "r": 66,
+    "dx": 150,
+    "dy": -100,
+    "spin": 36
+   },
+   {
+    "icon": "ms:play_arrow",
+    "shape": "sunny",
+    "role": "neutral",
+    "r": 58,
+    "dx": 158,
+    "dy": 118,
+    "spin": 44
+   },
+   {
+    "icon": "ms:cast",
+    "shape": "flower",
+    "role": "secondary",
+    "r": 48,
+    "dx": -150,
+    "dy": -112,
+    "spin": 30
+   }
+  ]
+ },
+ {
+  "id": "pluginstream",
+  "title": "PluginStream",
+  "tagline": [
+   "Open-source, plugin-based streaming",
+   "for every Android screen."
+  ],
+  "chips": [
+   "Phone",
+   "TV",
+   "Extensions",
+   "Open source"
+  ],
+  "features": [
+   {
+    "icon": "si:android",
+    "shape": "cookie9",
+    "role": "primary",
+    "r": 112,
+    "dx": 0,
+    "dy": 18,
+    "spin": 50
+   },
+   {
+    "icon": "ms:extension",
+    "shape": "clover4",
+    "role": "tertiary",
+    "r": 66,
+    "dx": 150,
+    "dy": -100,
+    "spin": 36
+   },
+   {
+    "icon": "ms:tv",
+    "shape": "sunny",
+    "role": "neutral",
+    "r": 58,
+    "dx": 158,
+    "dy": 118,
+    "spin": 44
+   },
+   {
+    "icon": "ms:favorite",
+    "shape": "flower",
+    "role": "secondary",
+    "r": 48,
+    "dx": -150,
+    "dy": -112,
+    "spin": 30
+   }
+  ]
+ }
+]

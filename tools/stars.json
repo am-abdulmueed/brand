@@ -1,0 +1,20 @@
+{
+ "charts": [
+  {
+   "id": "stars-pluginstream",
+   "href": "https://github.com/am-abdulmueed/PluginStream/stargazers",
+   "title": "Star history",
+   "subtitle": "am-abdulmueed/PluginStream · PluginStream",
+   "unit": "stars on GitHub",
+   "repos": [
+    {
+     "repo": "am-abdulmueed/PluginStream",
+     "label": "PluginStream",
+     "color": 0,
+     "sample_start": "2025-10-19",
+     "sample_total": 2400
+    }
+   ]
+  }
+ ]
+}

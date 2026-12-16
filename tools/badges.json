@@ -1,0 +1,179 @@
+{
+ "pill": [
+  {
+   "id": "get-github",
+   "icon": "si:github",
+   "overline": "Get it on",
+   "label": "GitHub",
+   "category": "download",
+   "animated": true,
+   "href": "https://github.com/am-abdulmueed/PluginStream/releases/latest"
+  },
+  {
+   "id": "get-phone",
+   "icon": "si:android",
+   "overline": "Download for",
+   "label": "Android Phone",
+   "category": "download",
+   "animated": true,
+   "href": "https://pluginstream.pages.dev/phone.html"
+  },
+  {
+   "id": "get-tv",
+   "icon": "ms:tv",
+   "overline": "Download for",
+   "label": "Android TV",
+   "category": "download",
+   "animated": true,
+   "href": "https://pluginstream.pages.dev/tv.html"
+  },
+  {
+   "id": "get-extensions",
+   "icon": "ms:extension",
+   "overline": "Get the",
+   "label": "Extensions",
+   "category": "download",
+   "animated": true,
+   "href": "https://pluginstream.pages.dev/extensions.html"
+  },
+  {
+   "id": "join-telegram",
+   "icon": "si:telegram",
+   "overline": "Join us on",
+   "label": "Telegram",
+   "category": "community",
+   "href": "https://pluginstream.pages.dev/telegram.html"
+  },
+  {
+   "id": "view-source",
+   "icon": "ms:code",
+   "overline": "View the",
+   "label": "Source code",
+   "category": "community",
+   "href": "https://github.com/am-abdulmueed/PluginStream"
+  },
+  {
+   "id": "get-support",
+   "icon": "ms:support_agent",
+   "overline": "Need help?",
+   "label": "Support",
+   "category": "support",
+   "animated": true,
+   "emphasis": "filled",
+   "href": "https://pluginstream.pages.dev/support.html"
+  },
+  {
+   "id": "part-of-pluginstream",
+   "icon": "ps",
+   "overline": "Part of",
+   "label": "PluginStream",
+   "category": "brand",
+   "href": "https://pluginstream.pages.dev"
+  }
+ ],
+ "split": [
+  {
+   "id": "android",
+   "icon": "si:android",
+   "key": "Android",
+   "value": "Phone · TV"
+  },
+  {
+   "id": "release",
+   "icon": "ms:rocket_launch",
+   "key": "Release",
+   "value": "v1.0.0",
+   "href": "https://github.com/am-abdulmueed/PluginStream/releases/latest"
+  },
+  {
+   "id": "downloads",
+   "icon": "ms:download",
+   "key": "Downloads",
+   "value": "10k+",
+   "href": "https://github.com/am-abdulmueed/PluginStream/releases"
+  },
+  {
+   "id": "plugins",
+   "icon": "ms:extension",
+   "key": "Plugins",
+   "value": "100+",
+   "href": "https://pluginstream.pages.dev/extensions.html"
+  },
+  {
+   "id": "license",
+   "icon": "ms:balance",
+   "key": "License",
+   "value": "Open source",
+   "href": "LICENSE"
+  },
+  {
+   "id": "telegram",
+   "icon": "si:telegram",
+   "key": "Telegram",
+   "value": "Join",
+   "href": "https://pluginstream.pages.dev/telegram.html"
+  }
+ ],
+ "tile": [
+  {
+   "id": "tile-android",
+   "icon": "si:android",
+   "label": "PluginStream",
+   "sub": "for Android",
+   "category": "project",
+   "animated": true,
+   "href": "https://github.com/am-abdulmueed/PluginStream"
+  },
+  {
+   "id": "tile-tv",
+   "icon": "ms:tv",
+   "label": "PluginStream TV",
+   "sub": "Android TV",
+   "category": "project",
+   "animated": true,
+   "href": "https://pluginstream.pages.dev/tv.html"
+  },
+  {
+   "id": "tile-extensions",
+   "icon": "ms:extension",
+   "label": "Extensions",
+   "sub": "Free add-ons",
+   "category": "project",
+   "animated": true,
+   "href": "https://pluginstream.pages.dev/extensions.html"
+  },
+  {
+   "id": "tile-website",
+   "icon": "ms:language",
+   "label": "Website",
+   "sub": "Docs and downloads",
+   "category": "project",
+   "animated": true,
+   "href": "https://pluginstream.pages.dev"
+  },
+  {
+   "id": "tile-telegram",
+   "icon": "si:telegram",
+   "label": "Telegram",
+   "sub": "Join the community",
+   "category": "community",
+   "href": "https://pluginstream.pages.dev/telegram.html"
+  },
+  {
+   "id": "tile-pluginstream",
+   "icon": "ps",
+   "label": "PluginStream",
+   "sub": "The project",
+   "category": "brand",
+   "href": "https://pluginstream.pages.dev"
+  },
+  {
+   "id": "tile-support",
+   "icon": "ms:support_agent",
+   "label": "Support",
+   "sub": "GitHub · Telegram",
+   "category": "support",
+   "href": "https://pluginstream.pages.dev/support.html"
+  }
+ ]
+}
