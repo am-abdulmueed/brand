@@ -275,12 +275,21 @@ def preview_svg(ic):
     return full_svg(ic).replace(' width="432" height="432">',
                                 f' width="432" height="432" role="img" aria-label="{label}"><title>{label}</title>', 1)
 
+def animated_svg(ic):
+    """Preview icon whose foreground gently pulses; still when reduced motion is on."""
+    css = ("<style>.a{transform-origin:54px 54px;animation:beat 2.4s ease-in-out infinite}"
+           "@keyframes beat{0%,100%{transform:scale(1)}12%{transform:scale(1.06)}24%{transform:scale(1)}}"
+           "@media (prefers-reduced-motion: reduce){*{animation:none!important}}</style>")
+    fg = svg_elems(ic["fg"])
+    return preview_svg(ic).replace("</title>", "</title>" + css, 1).replace(fg, f'<g class="a">{fg}</g>', 1)
+
 def previews_only():
     out = os.path.join(V1, "icons")
     os.makedirs(out, exist_ok=True)
     base = designs()
     for ic in base + [nightly(i) for i in base]:
         open(os.path.join(out, f'{ic["id"]}.svg'), "w").write(preview_svg(ic))
+        open(os.path.join(out, f'{ic["id"]}-animated.svg'), "w").write(animated_svg(ic))
         svg_to_png(full_svg(ic, "squircle"), os.path.join(out, f'{ic["id"]}-512.png'), 512, 512)
     print("icon previews written to", out)
 

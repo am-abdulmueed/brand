@@ -42,7 +42,8 @@
    "overline": "Join us on",
    "label": "Telegram",
    "category": "community",
-   "href": "https://pluginstream.pages.dev/telegram.html"
+   "href": "https://pluginstream.pages.dev/telegram.html",
+   "animated": true
   },
   {
    "id": "view-source",
@@ -50,7 +51,8 @@
    "overline": "View the",
    "label": "Source code",
    "category": "community",
-   "href": "https://github.com/am-abdulmueed/PluginStream"
+   "href": "https://github.com/am-abdulmueed/PluginStream",
+   "animated": true
   },
   {
    "id": "get-support",
@@ -68,7 +70,64 @@
    "overline": "Part of",
    "label": "PluginStream",
    "category": "brand",
-   "href": "https://pluginstream.pages.dev"
+   "href": "https://pluginstream.pages.dev",
+   "animated": true
+  },
+  {
+   "id": "signed",
+   "icon": "ms:verified",
+   "overline": "Official build",
+   "label": "Signed APK",
+   "category": "info",
+   "href": "https://github.com/am-abdulmueed/PluginStream/releases/latest",
+   "animated": true
+  },
+  {
+   "id": "part-of-betapix",
+   "icon": "ms:grid_view",
+   "overline": "Part of",
+   "label": "BetaPix",
+   "category": "community",
+   "href": "https://pluginstream.pages.dev",
+   "animated": true,
+   "logo": "betapix"
+  },
+  {
+   "id": "tracking",
+   "icon": "ms:visibility_off",
+   "overline": "Privacy",
+   "label": "No tracking",
+   "category": "info",
+   "href": "https://pluginstream.pages.dev",
+   "animated": true
+  },
+  {
+   "id": "website",
+   "icon": "ms:language",
+   "overline": "Visit our",
+   "label": "Website",
+   "category": "project",
+   "href": "https://pluginstream.pages.dev",
+   "animated": true
+  },
+  {
+   "id": "instagram",
+   "icon": "si:instagram",
+   "overline": "Follow us on",
+   "label": "Instagram",
+   "category": "community",
+   "href": "https://www.instagram.com/",
+   "animated": true
+  },
+  {
+   "id": "betapix",
+   "icon": "ms:grid_view",
+   "overline": "",
+   "label": "BetaPix",
+   "category": "community",
+   "href": "https://pluginstream.pages.dev",
+   "animated": true,
+   "logo": "betapix"
   }
  ],
  "split": [
@@ -76,42 +135,89 @@
    "id": "android",
    "icon": "si:android",
    "key": "Android",
-   "value": "Phone · TV"
+   "value": "Phone · TV",
+   "animated": true
   },
   {
    "id": "release",
    "icon": "ms:rocket_launch",
    "key": "Release",
    "value": "v1.0.0",
-   "href": "https://github.com/am-abdulmueed/PluginStream/releases/latest"
+   "href": "https://github.com/am-abdulmueed/PluginStream/releases/latest",
+   "animated": true
   },
   {
    "id": "downloads",
    "icon": "ms:download",
    "key": "Downloads",
    "value": "10k+",
-   "href": "https://github.com/am-abdulmueed/PluginStream/releases"
+   "href": "https://github.com/am-abdulmueed/PluginStream/releases",
+   "animated": true
   },
   {
    "id": "plugins",
    "icon": "ms:extension",
    "key": "Plugins",
    "value": "100+",
-   "href": "https://pluginstream.pages.dev/extensions.html"
+   "href": "https://pluginstream.pages.dev/extensions.html",
+   "animated": true
   },
   {
    "id": "license",
    "icon": "ms:balance",
    "key": "License",
    "value": "Open source",
-   "href": "LICENSE"
+   "href": "LICENSE",
+   "animated": true
   },
   {
    "id": "telegram",
    "icon": "si:telegram",
    "key": "Telegram",
    "value": "Join",
-   "href": "https://pluginstream.pages.dev/telegram.html"
+   "href": "https://pluginstream.pages.dev/telegram.html",
+   "animated": true
+  },
+  {
+   "id": "signed",
+   "icon": "ms:verified",
+   "key": "Signed",
+   "value": "APK",
+   "href": "https://github.com/am-abdulmueed/PluginStream/releases/latest",
+   "animated": true
+  },
+  {
+   "id": "betapix",
+   "icon": "ms:grid_view",
+   "key": "Part of",
+   "value": "betapix",
+   "href": "https://pluginstream.pages.dev",
+   "animated": true,
+   "logo": "betapix"
+  },
+  {
+   "id": "tracking",
+   "icon": "ms:visibility_off",
+   "key": "Tracking",
+   "value": "None",
+   "href": "https://pluginstream.pages.dev",
+   "animated": true
+  },
+  {
+   "id": "website",
+   "icon": "ms:language",
+   "key": "Website",
+   "value": "Visit",
+   "href": "https://pluginstream.pages.dev",
+   "animated": true
+  },
+  {
+   "id": "instagram",
+   "icon": "si:instagram",
+   "key": "Instagram",
+   "value": "Follow",
+   "href": "https://www.instagram.com/",
+   "animated": true
   }
  ],
  "tile": [
@@ -157,7 +263,8 @@
    "label": "Telegram",
    "sub": "Join the community",
    "category": "community",
-   "href": "https://pluginstream.pages.dev/telegram.html"
+   "href": "https://pluginstream.pages.dev/telegram.html",
+   "animated": true
   },
   {
    "id": "tile-pluginstream",
@@ -165,7 +272,8 @@
    "label": "PluginStream",
    "sub": "The project",
    "category": "brand",
-   "href": "https://pluginstream.pages.dev"
+   "href": "https://pluginstream.pages.dev",
+   "animated": true
   },
   {
    "id": "tile-support",
@@ -173,7 +281,55 @@
    "label": "Support",
    "sub": "GitHub · Telegram",
    "category": "support",
-   "href": "https://pluginstream.pages.dev/support.html"
+   "href": "https://pluginstream.pages.dev/support.html",
+   "animated": true
+  },
+  {
+   "id": "tile-signed",
+   "icon": "ms:verified",
+   "label": "Signed",
+   "sub": "Verified builds",
+   "category": "info",
+   "href": "https://github.com/am-abdulmueed/PluginStream/releases/latest",
+   "animated": true
+  },
+  {
+   "id": "tile-betapix",
+   "icon": "ms:grid_view",
+   "label": "BetaPix",
+   "sub": "The family",
+   "category": "community",
+   "href": "https://pluginstream.pages.dev",
+   "animated": true,
+   "logo": "betapix"
+  },
+  {
+   "id": "tile-tracking",
+   "icon": "ms:visibility_off",
+   "label": "No tracking",
+   "sub": "Private by design",
+   "category": "info",
+   "href": "https://pluginstream.pages.dev",
+   "animated": true
+  },
+  {
+   "id": "tile-instagram",
+   "icon": "si:instagram",
+   "label": "Instagram",
+   "sub": "Follow us",
+   "category": "community",
+   "href": "https://www.instagram.com/",
+   "animated": true
+  },
+  {
+   "id": "tile-part-of-betapix",
+   "icon": "ms:grid_view",
+   "label": "Part of BetaPix",
+   "sub": "The family",
+   "category": "community",
+   "href": "https://pluginstream.pages.dev",
+   "animated": true,
+   "logo": "part-of-betapix"
   }
  ]
 }

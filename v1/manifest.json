@@ -3,6 +3,58 @@
  "base": "https://am-abdulmueed.github.io/brand/v1/",
  "assets": [
   {
+   "path": "badges/pill/betapix-dark-animated.svg",
+   "kind": "pill",
+   "id": "betapix",
+   "theme": "dark",
+   "animated": true,
+   "format": "svg",
+   "width": 176,
+   "height": 60,
+   "alt": "BetaPix",
+   "href": "https://pluginstream.pages.dev",
+   "bytes": 3302
+  },
+  {
+   "path": "badges/pill/betapix-dark.svg",
+   "kind": "pill",
+   "id": "betapix",
+   "theme": "dark",
+   "animated": false,
+   "format": "svg",
+   "width": 176,
+   "height": 60,
+   "alt": "BetaPix",
+   "href": "https://pluginstream.pages.dev",
+   "bytes": 2782
+  },
+  {
+   "path": "badges/pill/betapix-light-animated.svg",
+   "kind": "pill",
+   "id": "betapix",
+   "theme": "light",
+   "animated": true,
+   "format": "svg",
+   "width": 176,
+   "height": 60,
+   "alt": "BetaPix",
+   "href": "https://pluginstream.pages.dev",
+   "bytes": 3302
+  },
+  {
+   "path": "badges/pill/betapix-light.svg",
+   "kind": "pill",
+   "id": "betapix",
+   "theme": "light",
+   "animated": false,
+   "format": "svg",
+   "width": 176,
+   "height": 60,
+   "alt": "BetaPix",
+   "href": "https://pluginstream.pages.dev",
+   "bytes": 2782
+  },
+  {
    "path": "badges/pill/get-extensions-dark-animated.svg",
    "kind": "pill",
    "id": "get-extensions",
@@ -263,6 +315,71 @@
    "bytes": 8849
   },
   {
+   "path": "badges/pill/instagram-dark-animated.svg",
+   "kind": "pill",
+   "id": "instagram",
+   "theme": "dark",
+   "animated": true,
+   "format": "svg",
+   "width": 197,
+   "height": 60,
+   "alt": "Follow us on Instagram",
+   "href": "https://www.instagram.com/",
+   "bytes": 10936
+  },
+  {
+   "path": "badges/pill/instagram-dark.svg",
+   "kind": "pill",
+   "id": "instagram",
+   "theme": "dark",
+   "animated": false,
+   "format": "svg",
+   "width": 197,
+   "height": 60,
+   "alt": "Follow us on Instagram",
+   "href": "https://www.instagram.com/",
+   "bytes": 10739
+  },
+  {
+   "path": "badges/pill/instagram-light-animated.svg",
+   "kind": "pill",
+   "id": "instagram",
+   "theme": "light",
+   "animated": true,
+   "format": "svg",
+   "width": 197,
+   "height": 60,
+   "alt": "Follow us on Instagram",
+   "href": "https://www.instagram.com/",
+   "bytes": 10936
+  },
+  {
+   "path": "badges/pill/instagram-light.svg",
+   "kind": "pill",
+   "id": "instagram",
+   "theme": "light",
+   "animated": false,
+   "format": "svg",
+   "width": 197,
+   "height": 60,
+   "alt": "Follow us on Instagram",
+   "href": "https://www.instagram.com/",
+   "bytes": 10739
+  },
+  {
+   "path": "badges/pill/join-telegram-dark-animated.svg",
+   "kind": "pill",
+   "id": "join-telegram",
+   "theme": "dark",
+   "animated": true,
+   "format": "svg",
+   "width": 187,
+   "height": 60,
+   "alt": "Join us on Telegram",
+   "href": "https://pluginstream.pages.dev/telegram.html",
+   "bytes": 8668
+  },
+  {
    "path": "badges/pill/join-telegram-dark.svg",
    "kind": "pill",
    "id": "join-telegram",
@@ -274,6 +391,19 @@
    "alt": "Join us on Telegram",
    "href": "https://pluginstream.pages.dev/telegram.html",
    "bytes": 8471
+  },
+  {
+   "path": "badges/pill/join-telegram-light-animated.svg",
+   "kind": "pill",
+   "id": "join-telegram",
+   "theme": "light",
+   "animated": true,
+   "format": "svg",
+   "width": 187,
+   "height": 60,
+   "alt": "Join us on Telegram",
+   "href": "https://pluginstream.pages.dev/telegram.html",
+   "bytes": 8668
   },
   {
    "path": "badges/pill/join-telegram-light.svg",
@@ -289,6 +419,71 @@
    "bytes": 8471
   },
   {
+   "path": "badges/pill/part-of-betapix-dark-animated.svg",
+   "kind": "pill",
+   "id": "part-of-betapix",
+   "theme": "dark",
+   "animated": true,
+   "format": "svg",
+   "width": 176,
+   "height": 60,
+   "alt": "Part of BetaPix",
+   "href": "https://pluginstream.pages.dev",
+   "bytes": 5111
+  },
+  {
+   "path": "badges/pill/part-of-betapix-dark.svg",
+   "kind": "pill",
+   "id": "part-of-betapix",
+   "theme": "dark",
+   "animated": false,
+   "format": "svg",
+   "width": 176,
+   "height": 60,
+   "alt": "Part of BetaPix",
+   "href": "https://pluginstream.pages.dev",
+   "bytes": 4591
+  },
+  {
+   "path": "badges/pill/part-of-betapix-light-animated.svg",
+   "kind": "pill",
+   "id": "part-of-betapix",
+   "theme": "light",
+   "animated": true,
+   "format": "svg",
+   "width": 176,
+   "height": 60,
+   "alt": "Part of BetaPix",
+   "href": "https://pluginstream.pages.dev",
+   "bytes": 5111
+  },
+  {
+   "path": "badges/pill/part-of-betapix-light.svg",
+   "kind": "pill",
+   "id": "part-of-betapix",
+   "theme": "light",
+   "animated": false,
+   "format": "svg",
+   "width": 176,
+   "height": 60,
+   "alt": "Part of BetaPix",
+   "href": "https://pluginstream.pages.dev",
+   "bytes": 4591
+  },
+  {
+   "path": "badges/pill/part-of-pluginstream-dark-animated.svg",
+   "kind": "pill",
+   "id": "part-of-pluginstream",
+   "theme": "dark",
+   "animated": true,
+   "format": "svg",
+   "width": 231,
+   "height": 60,
+   "alt": "Part of PluginStream",
+   "href": "https://pluginstream.pages.dev",
+   "bytes": 15603
+  },
+  {
    "path": "badges/pill/part-of-pluginstream-dark.svg",
    "kind": "pill",
    "id": "part-of-pluginstream",
@@ -300,6 +495,19 @@
    "alt": "Part of PluginStream",
    "href": "https://pluginstream.pages.dev",
    "bytes": 15406
+  },
+  {
+   "path": "badges/pill/part-of-pluginstream-light-animated.svg",
+   "kind": "pill",
+   "id": "part-of-pluginstream",
+   "theme": "light",
+   "animated": true,
+   "format": "svg",
+   "width": 231,
+   "height": 60,
+   "alt": "Part of PluginStream",
+   "href": "https://pluginstream.pages.dev",
+   "bytes": 15603
   },
   {
    "path": "badges/pill/part-of-pluginstream-light.svg",
@@ -315,6 +523,123 @@
    "bytes": 15406
   },
   {
+   "path": "badges/pill/signed-dark-animated.svg",
+   "kind": "pill",
+   "id": "signed",
+   "theme": "dark",
+   "animated": true,
+   "format": "svg",
+   "width": 209,
+   "height": 60,
+   "alt": "Official build Signed APK",
+   "href": "https://github.com/am-abdulmueed/PluginStream/releases/latest",
+   "bytes": 10482
+  },
+  {
+   "path": "badges/pill/signed-dark.svg",
+   "kind": "pill",
+   "id": "signed",
+   "theme": "dark",
+   "animated": false,
+   "format": "svg",
+   "width": 209,
+   "height": 60,
+   "alt": "Official build Signed APK",
+   "href": "https://github.com/am-abdulmueed/PluginStream/releases/latest",
+   "bytes": 10285
+  },
+  {
+   "path": "badges/pill/signed-light-animated.svg",
+   "kind": "pill",
+   "id": "signed",
+   "theme": "light",
+   "animated": true,
+   "format": "svg",
+   "width": 209,
+   "height": 60,
+   "alt": "Official build Signed APK",
+   "href": "https://github.com/am-abdulmueed/PluginStream/releases/latest",
+   "bytes": 10482
+  },
+  {
+   "path": "badges/pill/signed-light.svg",
+   "kind": "pill",
+   "id": "signed",
+   "theme": "light",
+   "animated": false,
+   "format": "svg",
+   "width": 209,
+   "height": 60,
+   "alt": "Official build Signed APK",
+   "href": "https://github.com/am-abdulmueed/PluginStream/releases/latest",
+   "bytes": 10285
+  },
+  {
+   "path": "badges/pill/tracking-dark-animated.svg",
+   "kind": "pill",
+   "id": "tracking",
+   "theme": "dark",
+   "animated": true,
+   "format": "svg",
+   "width": 211,
+   "height": 60,
+   "alt": "Privacy No tracking",
+   "href": "https://pluginstream.pages.dev",
+   "bytes": 9599
+  },
+  {
+   "path": "badges/pill/tracking-dark.svg",
+   "kind": "pill",
+   "id": "tracking",
+   "theme": "dark",
+   "animated": false,
+   "format": "svg",
+   "width": 211,
+   "height": 60,
+   "alt": "Privacy No tracking",
+   "href": "https://pluginstream.pages.dev",
+   "bytes": 9402
+  },
+  {
+   "path": "badges/pill/tracking-light-animated.svg",
+   "kind": "pill",
+   "id": "tracking",
+   "theme": "light",
+   "animated": true,
+   "format": "svg",
+   "width": 211,
+   "height": 60,
+   "alt": "Privacy No tracking",
+   "href": "https://pluginstream.pages.dev",
+   "bytes": 9599
+  },
+  {
+   "path": "badges/pill/tracking-light.svg",
+   "kind": "pill",
+   "id": "tracking",
+   "theme": "light",
+   "animated": false,
+   "format": "svg",
+   "width": 211,
+   "height": 60,
+   "alt": "Privacy No tracking",
+   "href": "https://pluginstream.pages.dev",
+   "bytes": 9402
+  },
+  {
+   "path": "badges/pill/view-source-dark-animated.svg",
+   "kind": "pill",
+   "id": "view-source",
+   "theme": "dark",
+   "animated": true,
+   "format": "svg",
+   "width": 218,
+   "height": 60,
+   "alt": "View the Source code",
+   "href": "https://github.com/am-abdulmueed/PluginStream",
+   "bytes": 9137
+  },
+  {
    "path": "badges/pill/view-source-dark.svg",
    "kind": "pill",
    "id": "view-source",
@@ -326,6 +651,19 @@
    "alt": "View the Source code",
    "href": "https://github.com/am-abdulmueed/PluginStream",
    "bytes": 8940
+  },
+  {
+   "path": "badges/pill/view-source-light-animated.svg",
+   "kind": "pill",
+   "id": "view-source",
+   "theme": "light",
+   "animated": true,
+   "format": "svg",
+   "width": 218,
+   "height": 60,
+   "alt": "View the Source code",
+   "href": "https://github.com/am-abdulmueed/PluginStream",
+   "bytes": 9137
   },
   {
    "path": "badges/pill/view-source-light.svg",
@@ -341,6 +679,71 @@
    "bytes": 8940
   },
   {
+   "path": "badges/pill/website-dark-animated.svg",
+   "kind": "pill",
+   "id": "website",
+   "theme": "dark",
+   "animated": true,
+   "format": "svg",
+   "width": 175,
+   "height": 60,
+   "alt": "Visit our Website",
+   "href": "https://pluginstream.pages.dev",
+   "bytes": 9277
+  },
+  {
+   "path": "badges/pill/website-dark.svg",
+   "kind": "pill",
+   "id": "website",
+   "theme": "dark",
+   "animated": false,
+   "format": "svg",
+   "width": 175,
+   "height": 60,
+   "alt": "Visit our Website",
+   "href": "https://pluginstream.pages.dev",
+   "bytes": 9080
+  },
+  {
+   "path": "badges/pill/website-light-animated.svg",
+   "kind": "pill",
+   "id": "website",
+   "theme": "light",
+   "animated": true,
+   "format": "svg",
+   "width": 175,
+   "height": 60,
+   "alt": "Visit our Website",
+   "href": "https://pluginstream.pages.dev",
+   "bytes": 9277
+  },
+  {
+   "path": "badges/pill/website-light.svg",
+   "kind": "pill",
+   "id": "website",
+   "theme": "light",
+   "animated": false,
+   "format": "svg",
+   "width": 175,
+   "height": 60,
+   "alt": "Visit our Website",
+   "href": "https://pluginstream.pages.dev",
+   "bytes": 9080
+  },
+  {
+   "path": "badges/split/android-dark-animated.svg",
+   "kind": "split",
+   "id": "android",
+   "theme": "dark",
+   "animated": true,
+   "format": "svg",
+   "width": 203,
+   "height": 32,
+   "alt": "Android: Phone · TV",
+   "href": null,
+   "bytes": 5624
+  },
+  {
    "path": "badges/split/android-dark.svg",
    "kind": "split",
    "id": "android",
@@ -351,7 +754,20 @@
    "height": 32,
    "alt": "Android: Phone · TV",
    "href": null,
-   "bytes": 5356
+   "bytes": 5373
+  },
+  {
+   "path": "badges/split/android-light-animated.svg",
+   "kind": "split",
+   "id": "android",
+   "theme": "light",
+   "animated": true,
+   "format": "svg",
+   "width": 203,
+   "height": 32,
+   "alt": "Android: Phone · TV",
+   "href": null,
+   "bytes": 5624
   },
   {
    "path": "badges/split/android-light.svg",
@@ -364,7 +780,72 @@
    "height": 32,
    "alt": "Android: Phone · TV",
    "href": null,
-   "bytes": 5356
+   "bytes": 5373
+  },
+  {
+   "path": "badges/split/betapix-dark-animated.svg",
+   "kind": "split",
+   "id": "betapix",
+   "theme": "dark",
+   "animated": true,
+   "format": "svg",
+   "width": 183,
+   "height": 32,
+   "alt": "Part of BetaPix",
+   "href": "https://pluginstream.pages.dev",
+   "bytes": 5266
+  },
+  {
+   "path": "badges/split/betapix-dark.svg",
+   "kind": "split",
+   "id": "betapix",
+   "theme": "dark",
+   "animated": false,
+   "format": "svg",
+   "width": 183,
+   "height": 32,
+   "alt": "Part of BetaPix",
+   "href": "https://pluginstream.pages.dev",
+   "bytes": 4746
+  },
+  {
+   "path": "badges/split/betapix-light-animated.svg",
+   "kind": "split",
+   "id": "betapix",
+   "theme": "light",
+   "animated": true,
+   "format": "svg",
+   "width": 183,
+   "height": 32,
+   "alt": "Part of BetaPix",
+   "href": "https://pluginstream.pages.dev",
+   "bytes": 5266
+  },
+  {
+   "path": "badges/split/betapix-light.svg",
+   "kind": "split",
+   "id": "betapix",
+   "theme": "light",
+   "animated": false,
+   "format": "svg",
+   "width": 183,
+   "height": 32,
+   "alt": "Part of BetaPix",
+   "href": "https://pluginstream.pages.dev",
+   "bytes": 4746
+  },
+  {
+   "path": "badges/split/downloads-dark-animated.svg",
+   "kind": "split",
+   "id": "downloads",
+   "theme": "dark",
+   "animated": true,
+   "format": "svg",
+   "width": 182,
+   "height": 32,
+   "alt": "Downloads: 10k+",
+   "href": "https://github.com/am-abdulmueed/PluginStream/releases",
+   "bytes": 5095
   },
   {
    "path": "badges/split/downloads-dark.svg",
@@ -377,7 +858,20 @@
    "height": 32,
    "alt": "Downloads: 10k+",
    "href": "https://github.com/am-abdulmueed/PluginStream/releases",
-   "bytes": 4827
+   "bytes": 4844
+  },
+  {
+   "path": "badges/split/downloads-light-animated.svg",
+   "kind": "split",
+   "id": "downloads",
+   "theme": "light",
+   "animated": true,
+   "format": "svg",
+   "width": 182,
+   "height": 32,
+   "alt": "Downloads: 10k+",
+   "href": "https://github.com/am-abdulmueed/PluginStream/releases",
+   "bytes": 5095
   },
   {
    "path": "badges/split/downloads-light.svg",
@@ -390,7 +884,72 @@
    "height": 32,
    "alt": "Downloads: 10k+",
    "href": "https://github.com/am-abdulmueed/PluginStream/releases",
-   "bytes": 4827
+   "bytes": 4844
+  },
+  {
+   "path": "badges/split/instagram-dark-animated.svg",
+   "kind": "split",
+   "id": "instagram",
+   "theme": "dark",
+   "animated": true,
+   "format": "svg",
+   "width": 190,
+   "height": 32,
+   "alt": "Instagram: Follow",
+   "href": "https://www.instagram.com/",
+   "bytes": 7277
+  },
+  {
+   "path": "badges/split/instagram-dark.svg",
+   "kind": "split",
+   "id": "instagram",
+   "theme": "dark",
+   "animated": false,
+   "format": "svg",
+   "width": 190,
+   "height": 32,
+   "alt": "Instagram: Follow",
+   "href": "https://www.instagram.com/",
+   "bytes": 7026
+  },
+  {
+   "path": "badges/split/instagram-light-animated.svg",
+   "kind": "split",
+   "id": "instagram",
+   "theme": "light",
+   "animated": true,
+   "format": "svg",
+   "width": 190,
+   "height": 32,
+   "alt": "Instagram: Follow",
+   "href": "https://www.instagram.com/",
+   "bytes": 7277
+  },
+  {
+   "path": "badges/split/instagram-light.svg",
+   "kind": "split",
+   "id": "instagram",
+   "theme": "light",
+   "animated": false,
+   "format": "svg",
+   "width": 190,
+   "height": 32,
+   "alt": "Instagram: Follow",
+   "href": "https://www.instagram.com/",
+   "bytes": 7026
+  },
+  {
+   "path": "badges/split/license-dark-animated.svg",
+   "kind": "split",
+   "id": "license",
+   "theme": "dark",
+   "animated": true,
+   "format": "svg",
+   "width": 215,
+   "height": 32,
+   "alt": "License: Open source",
+   "href": "LICENSE",
+   "bytes": 7163
   },
   {
    "path": "badges/split/license-dark.svg",
@@ -403,7 +962,20 @@
    "height": 32,
    "alt": "License: Open source",
    "href": "LICENSE",
-   "bytes": 6895
+   "bytes": 6912
+  },
+  {
+   "path": "badges/split/license-light-animated.svg",
+   "kind": "split",
+   "id": "license",
+   "theme": "light",
+   "animated": true,
+   "format": "svg",
+   "width": 215,
+   "height": 32,
+   "alt": "License: Open source",
+   "href": "LICENSE",
+   "bytes": 7163
   },
   {
    "path": "badges/split/license-light.svg",
@@ -416,7 +988,20 @@
    "height": 32,
    "alt": "License: Open source",
    "href": "LICENSE",
-   "bytes": 6895
+   "bytes": 6912
+  },
+  {
+   "path": "badges/split/plugins-dark-animated.svg",
+   "kind": "split",
+   "id": "plugins",
+   "theme": "dark",
+   "animated": true,
+   "format": "svg",
+   "width": 157,
+   "height": 32,
+   "alt": "Plugins: 100+",
+   "href": "https://pluginstream.pages.dev/extensions.html",
+   "bytes": 4266
   },
   {
    "path": "badges/split/plugins-dark.svg",
@@ -429,7 +1014,20 @@
    "height": 32,
    "alt": "Plugins: 100+",
    "href": "https://pluginstream.pages.dev/extensions.html",
-   "bytes": 3998
+   "bytes": 4015
+  },
+  {
+   "path": "badges/split/plugins-light-animated.svg",
+   "kind": "split",
+   "id": "plugins",
+   "theme": "light",
+   "animated": true,
+   "format": "svg",
+   "width": 157,
+   "height": 32,
+   "alt": "Plugins: 100+",
+   "href": "https://pluginstream.pages.dev/extensions.html",
+   "bytes": 4266
   },
   {
    "path": "badges/split/plugins-light.svg",
@@ -442,7 +1040,20 @@
    "height": 32,
    "alt": "Plugins: 100+",
    "href": "https://pluginstream.pages.dev/extensions.html",
-   "bytes": 3998
+   "bytes": 4015
+  },
+  {
+   "path": "badges/split/release-dark-animated.svg",
+   "kind": "split",
+   "id": "release",
+   "theme": "dark",
+   "animated": true,
+   "format": "svg",
+   "width": 168,
+   "height": 32,
+   "alt": "Release: v1.0.0",
+   "href": "https://github.com/am-abdulmueed/PluginStream/releases/latest",
+   "bytes": 5280
   },
   {
    "path": "badges/split/release-dark.svg",
@@ -455,7 +1066,20 @@
    "height": 32,
    "alt": "Release: v1.0.0",
    "href": "https://github.com/am-abdulmueed/PluginStream/releases/latest",
-   "bytes": 5012
+   "bytes": 5029
+  },
+  {
+   "path": "badges/split/release-light-animated.svg",
+   "kind": "split",
+   "id": "release",
+   "theme": "light",
+   "animated": true,
+   "format": "svg",
+   "width": 168,
+   "height": 32,
+   "alt": "Release: v1.0.0",
+   "href": "https://github.com/am-abdulmueed/PluginStream/releases/latest",
+   "bytes": 5280
   },
   {
    "path": "badges/split/release-light.svg",
@@ -468,7 +1092,72 @@
    "height": 32,
    "alt": "Release: v1.0.0",
    "href": "https://github.com/am-abdulmueed/PluginStream/releases/latest",
-   "bytes": 5012
+   "bytes": 5029
+  },
+  {
+   "path": "badges/split/signed-dark-animated.svg",
+   "kind": "split",
+   "id": "signed",
+   "theme": "dark",
+   "animated": true,
+   "format": "svg",
+   "width": 151,
+   "height": 32,
+   "alt": "Signed: APK",
+   "href": "https://github.com/am-abdulmueed/PluginStream/releases/latest",
+   "bytes": 4534
+  },
+  {
+   "path": "badges/split/signed-dark.svg",
+   "kind": "split",
+   "id": "signed",
+   "theme": "dark",
+   "animated": false,
+   "format": "svg",
+   "width": 151,
+   "height": 32,
+   "alt": "Signed: APK",
+   "href": "https://github.com/am-abdulmueed/PluginStream/releases/latest",
+   "bytes": 4283
+  },
+  {
+   "path": "badges/split/signed-light-animated.svg",
+   "kind": "split",
+   "id": "signed",
+   "theme": "light",
+   "animated": true,
+   "format": "svg",
+   "width": 151,
+   "height": 32,
+   "alt": "Signed: APK",
+   "href": "https://github.com/am-abdulmueed/PluginStream/releases/latest",
+   "bytes": 4534
+  },
+  {
+   "path": "badges/split/signed-light.svg",
+   "kind": "split",
+   "id": "signed",
+   "theme": "light",
+   "animated": false,
+   "format": "svg",
+   "width": 151,
+   "height": 32,
+   "alt": "Signed: APK",
+   "href": "https://github.com/am-abdulmueed/PluginStream/releases/latest",
+   "bytes": 4283
+  },
+  {
+   "path": "badges/split/telegram-dark-animated.svg",
+   "kind": "split",
+   "id": "telegram",
+   "theme": "dark",
+   "animated": true,
+   "format": "svg",
+   "width": 168,
+   "height": 32,
+   "alt": "Telegram: Join",
+   "href": "https://pluginstream.pages.dev/telegram.html",
+   "bytes": 4955
   },
   {
    "path": "badges/split/telegram-dark.svg",
@@ -481,7 +1170,20 @@
    "height": 32,
    "alt": "Telegram: Join",
    "href": "https://pluginstream.pages.dev/telegram.html",
-   "bytes": 4687
+   "bytes": 4704
+  },
+  {
+   "path": "badges/split/telegram-light-animated.svg",
+   "kind": "split",
+   "id": "telegram",
+   "theme": "light",
+   "animated": true,
+   "format": "svg",
+   "width": 168,
+   "height": 32,
+   "alt": "Telegram: Join",
+   "href": "https://pluginstream.pages.dev/telegram.html",
+   "bytes": 4955
   },
   {
    "path": "badges/split/telegram-light.svg",
@@ -494,7 +1196,111 @@
    "height": 32,
    "alt": "Telegram: Join",
    "href": "https://pluginstream.pages.dev/telegram.html",
-   "bytes": 4687
+   "bytes": 4704
+  },
+  {
+   "path": "badges/split/tracking-dark-animated.svg",
+   "kind": "split",
+   "id": "tracking",
+   "theme": "dark",
+   "animated": true,
+   "format": "svg",
+   "width": 170,
+   "height": 32,
+   "alt": "Tracking: None",
+   "href": "https://pluginstream.pages.dev",
+   "bytes": 5651
+  },
+  {
+   "path": "badges/split/tracking-dark.svg",
+   "kind": "split",
+   "id": "tracking",
+   "theme": "dark",
+   "animated": false,
+   "format": "svg",
+   "width": 170,
+   "height": 32,
+   "alt": "Tracking: None",
+   "href": "https://pluginstream.pages.dev",
+   "bytes": 5400
+  },
+  {
+   "path": "badges/split/tracking-light-animated.svg",
+   "kind": "split",
+   "id": "tracking",
+   "theme": "light",
+   "animated": true,
+   "format": "svg",
+   "width": 170,
+   "height": 32,
+   "alt": "Tracking: None",
+   "href": "https://pluginstream.pages.dev",
+   "bytes": 5651
+  },
+  {
+   "path": "badges/split/tracking-light.svg",
+   "kind": "split",
+   "id": "tracking",
+   "theme": "light",
+   "animated": false,
+   "format": "svg",
+   "width": 170,
+   "height": 32,
+   "alt": "Tracking: None",
+   "href": "https://pluginstream.pages.dev",
+   "bytes": 5400
+  },
+  {
+   "path": "badges/split/website-dark-animated.svg",
+   "kind": "split",
+   "id": "website",
+   "theme": "dark",
+   "animated": true,
+   "format": "svg",
+   "width": 162,
+   "height": 32,
+   "alt": "Website: Visit",
+   "href": "https://pluginstream.pages.dev",
+   "bytes": 5984
+  },
+  {
+   "path": "badges/split/website-dark.svg",
+   "kind": "split",
+   "id": "website",
+   "theme": "dark",
+   "animated": false,
+   "format": "svg",
+   "width": 162,
+   "height": 32,
+   "alt": "Website: Visit",
+   "href": "https://pluginstream.pages.dev",
+   "bytes": 5733
+  },
+  {
+   "path": "badges/split/website-light-animated.svg",
+   "kind": "split",
+   "id": "website",
+   "theme": "light",
+   "animated": true,
+   "format": "svg",
+   "width": 162,
+   "height": 32,
+   "alt": "Website: Visit",
+   "href": "https://pluginstream.pages.dev",
+   "bytes": 5984
+  },
+  {
+   "path": "badges/split/website-light.svg",
+   "kind": "split",
+   "id": "website",
+   "theme": "light",
+   "animated": false,
+   "format": "svg",
+   "width": 162,
+   "height": 32,
+   "alt": "Website: Visit",
+   "href": "https://pluginstream.pages.dev",
+   "bytes": 5733
   },
   {
    "path": "badges/tile/tile-android-dark-animated.svg",
@@ -549,6 +1355,58 @@
    "bytes": 10690
   },
   {
+   "path": "badges/tile/tile-betapix-dark-animated.svg",
+   "kind": "tile",
+   "id": "tile-betapix",
+   "theme": "dark",
+   "animated": true,
+   "format": "svg",
+   "width": 152,
+   "height": 152,
+   "alt": "BetaPix",
+   "href": "https://pluginstream.pages.dev",
+   "bytes": 3305
+  },
+  {
+   "path": "badges/tile/tile-betapix-dark.svg",
+   "kind": "tile",
+   "id": "tile-betapix",
+   "theme": "dark",
+   "animated": false,
+   "format": "svg",
+   "width": 152,
+   "height": 152,
+   "alt": "BetaPix",
+   "href": "https://pluginstream.pages.dev",
+   "bytes": 2785
+  },
+  {
+   "path": "badges/tile/tile-betapix-light-animated.svg",
+   "kind": "tile",
+   "id": "tile-betapix",
+   "theme": "light",
+   "animated": true,
+   "format": "svg",
+   "width": 152,
+   "height": 152,
+   "alt": "BetaPix",
+   "href": "https://pluginstream.pages.dev",
+   "bytes": 3305
+  },
+  {
+   "path": "badges/tile/tile-betapix-light.svg",
+   "kind": "tile",
+   "id": "tile-betapix",
+   "theme": "light",
+   "animated": false,
+   "format": "svg",
+   "width": 152,
+   "height": 152,
+   "alt": "BetaPix",
+   "href": "https://pluginstream.pages.dev",
+   "bytes": 2785
+  },
+  {
    "path": "badges/tile/tile-extensions-dark-animated.svg",
    "kind": "tile",
    "id": "tile-extensions",
@@ -601,6 +1459,123 @@
    "bytes": 10055
   },
   {
+   "path": "badges/tile/tile-instagram-dark-animated.svg",
+   "kind": "tile",
+   "id": "tile-instagram",
+   "theme": "dark",
+   "animated": true,
+   "format": "svg",
+   "width": 152,
+   "height": 152,
+   "alt": "Instagram Follow us",
+   "href": "https://www.instagram.com/",
+   "bytes": 10469
+  },
+  {
+   "path": "badges/tile/tile-instagram-dark.svg",
+   "kind": "tile",
+   "id": "tile-instagram",
+   "theme": "dark",
+   "animated": false,
+   "format": "svg",
+   "width": 152,
+   "height": 152,
+   "alt": "Instagram Follow us",
+   "href": "https://www.instagram.com/",
+   "bytes": 10274
+  },
+  {
+   "path": "badges/tile/tile-instagram-light-animated.svg",
+   "kind": "tile",
+   "id": "tile-instagram",
+   "theme": "light",
+   "animated": true,
+   "format": "svg",
+   "width": 152,
+   "height": 152,
+   "alt": "Instagram Follow us",
+   "href": "https://www.instagram.com/",
+   "bytes": 10469
+  },
+  {
+   "path": "badges/tile/tile-instagram-light.svg",
+   "kind": "tile",
+   "id": "tile-instagram",
+   "theme": "light",
+   "animated": false,
+   "format": "svg",
+   "width": 152,
+   "height": 152,
+   "alt": "Instagram Follow us",
+   "href": "https://www.instagram.com/",
+   "bytes": 10274
+  },
+  {
+   "path": "badges/tile/tile-part-of-betapix-dark-animated.svg",
+   "kind": "tile",
+   "id": "tile-part-of-betapix",
+   "theme": "dark",
+   "animated": true,
+   "format": "svg",
+   "width": 152,
+   "height": 152,
+   "alt": "Part of BetaPix",
+   "href": "https://pluginstream.pages.dev",
+   "bytes": 5289
+  },
+  {
+   "path": "badges/tile/tile-part-of-betapix-dark.svg",
+   "kind": "tile",
+   "id": "tile-part-of-betapix",
+   "theme": "dark",
+   "animated": false,
+   "format": "svg",
+   "width": 152,
+   "height": 152,
+   "alt": "Part of BetaPix",
+   "href": "https://pluginstream.pages.dev",
+   "bytes": 4544
+  },
+  {
+   "path": "badges/tile/tile-part-of-betapix-light-animated.svg",
+   "kind": "tile",
+   "id": "tile-part-of-betapix",
+   "theme": "light",
+   "animated": true,
+   "format": "svg",
+   "width": 152,
+   "height": 152,
+   "alt": "Part of BetaPix",
+   "href": "https://pluginstream.pages.dev",
+   "bytes": 5289
+  },
+  {
+   "path": "badges/tile/tile-part-of-betapix-light.svg",
+   "kind": "tile",
+   "id": "tile-part-of-betapix",
+   "theme": "light",
+   "animated": false,
+   "format": "svg",
+   "width": 152,
+   "height": 152,
+   "alt": "Part of BetaPix",
+   "href": "https://pluginstream.pages.dev",
+   "bytes": 4544
+  },
+  {
+   "path": "badges/tile/tile-pluginstream-dark-animated.svg",
+   "kind": "tile",
+   "id": "tile-pluginstream",
+   "theme": "dark",
+   "animated": true,
+   "format": "svg",
+   "width": 152,
+   "height": 152,
+   "alt": "PluginStream The project",
+   "href": "https://pluginstream.pages.dev",
+   "bytes": 16605
+  },
+  {
    "path": "badges/tile/tile-pluginstream-dark.svg",
    "kind": "tile",
    "id": "tile-pluginstream",
@@ -612,6 +1587,19 @@
    "alt": "PluginStream The project",
    "href": "https://pluginstream.pages.dev",
    "bytes": 16410
+  },
+  {
+   "path": "badges/tile/tile-pluginstream-light-animated.svg",
+   "kind": "tile",
+   "id": "tile-pluginstream",
+   "theme": "light",
+   "animated": true,
+   "format": "svg",
+   "width": 152,
+   "height": 152,
+   "alt": "PluginStream The project",
+   "href": "https://pluginstream.pages.dev",
+   "bytes": 16605
   },
   {
    "path": "badges/tile/tile-pluginstream-light.svg",
@@ -627,6 +1615,71 @@
    "bytes": 16410
   },
   {
+   "path": "badges/tile/tile-signed-dark-animated.svg",
+   "kind": "tile",
+   "id": "tile-signed",
+   "theme": "dark",
+   "animated": true,
+   "format": "svg",
+   "width": 152,
+   "height": 152,
+   "alt": "Signed Verified builds",
+   "href": "https://github.com/am-abdulmueed/PluginStream/releases/latest",
+   "bytes": 10283
+  },
+  {
+   "path": "badges/tile/tile-signed-dark.svg",
+   "kind": "tile",
+   "id": "tile-signed",
+   "theme": "dark",
+   "animated": false,
+   "format": "svg",
+   "width": 152,
+   "height": 152,
+   "alt": "Signed Verified builds",
+   "href": "https://github.com/am-abdulmueed/PluginStream/releases/latest",
+   "bytes": 10088
+  },
+  {
+   "path": "badges/tile/tile-signed-light-animated.svg",
+   "kind": "tile",
+   "id": "tile-signed",
+   "theme": "light",
+   "animated": true,
+   "format": "svg",
+   "width": 152,
+   "height": 152,
+   "alt": "Signed Verified builds",
+   "href": "https://github.com/am-abdulmueed/PluginStream/releases/latest",
+   "bytes": 10283
+  },
+  {
+   "path": "badges/tile/tile-signed-light.svg",
+   "kind": "tile",
+   "id": "tile-signed",
+   "theme": "light",
+   "animated": false,
+   "format": "svg",
+   "width": 152,
+   "height": 152,
+   "alt": "Signed Verified builds",
+   "href": "https://github.com/am-abdulmueed/PluginStream/releases/latest",
+   "bytes": 10088
+  },
+  {
+   "path": "badges/tile/tile-support-dark-animated.svg",
+   "kind": "tile",
+   "id": "tile-support",
+   "theme": "dark",
+   "animated": true,
+   "format": "svg",
+   "width": 152,
+   "height": 152,
+   "alt": "Support GitHub · Telegram",
+   "href": "https://pluginstream.pages.dev/support.html",
+   "bytes": 13355
+  },
+  {
    "path": "badges/tile/tile-support-dark.svg",
    "kind": "tile",
    "id": "tile-support",
@@ -638,6 +1691,19 @@
    "alt": "Support GitHub · Telegram",
    "href": "https://pluginstream.pages.dev/support.html",
    "bytes": 13106
+  },
+  {
+   "path": "badges/tile/tile-support-light-animated.svg",
+   "kind": "tile",
+   "id": "tile-support",
+   "theme": "light",
+   "animated": true,
+   "format": "svg",
+   "width": 152,
+   "height": 152,
+   "alt": "Support GitHub · Telegram",
+   "href": "https://pluginstream.pages.dev/support.html",
+   "bytes": 13355
   },
   {
    "path": "badges/tile/tile-support-light.svg",
@@ -653,6 +1719,19 @@
    "bytes": 13106
   },
   {
+   "path": "badges/tile/tile-telegram-dark-animated.svg",
+   "kind": "tile",
+   "id": "tile-telegram",
+   "theme": "dark",
+   "animated": true,
+   "format": "svg",
+   "width": 152,
+   "height": 152,
+   "alt": "Telegram Join the community",
+   "href": "https://pluginstream.pages.dev/telegram.html",
+   "bytes": 11129
+  },
+  {
    "path": "badges/tile/tile-telegram-dark.svg",
    "kind": "tile",
    "id": "tile-telegram",
@@ -666,6 +1745,19 @@
    "bytes": 10934
   },
   {
+   "path": "badges/tile/tile-telegram-light-animated.svg",
+   "kind": "tile",
+   "id": "tile-telegram",
+   "theme": "light",
+   "animated": true,
+   "format": "svg",
+   "width": 152,
+   "height": 152,
+   "alt": "Telegram Join the community",
+   "href": "https://pluginstream.pages.dev/telegram.html",
+   "bytes": 11129
+  },
+  {
    "path": "badges/tile/tile-telegram-light.svg",
    "kind": "tile",
    "id": "tile-telegram",
@@ -677,6 +1769,58 @@
    "alt": "Telegram Join the community",
    "href": "https://pluginstream.pages.dev/telegram.html",
    "bytes": 10934
+  },
+  {
+   "path": "badges/tile/tile-tracking-dark-animated.svg",
+   "kind": "tile",
+   "id": "tile-tracking",
+   "theme": "dark",
+   "animated": true,
+   "format": "svg",
+   "width": 152,
+   "height": 152,
+   "alt": "No tracking Private by design",
+   "href": "https://pluginstream.pages.dev",
+   "bytes": 12268
+  },
+  {
+   "path": "badges/tile/tile-tracking-dark.svg",
+   "kind": "tile",
+   "id": "tile-tracking",
+   "theme": "dark",
+   "animated": false,
+   "format": "svg",
+   "width": 152,
+   "height": 152,
+   "alt": "No tracking Private by design",
+   "href": "https://pluginstream.pages.dev",
+   "bytes": 12073
+  },
+  {
+   "path": "badges/tile/tile-tracking-light-animated.svg",
+   "kind": "tile",
+   "id": "tile-tracking",
+   "theme": "light",
+   "animated": true,
+   "format": "svg",
+   "width": 152,
+   "height": 152,
+   "alt": "No tracking Private by design",
+   "href": "https://pluginstream.pages.dev",
+   "bytes": 12268
+  },
+  {
+   "path": "badges/tile/tile-tracking-light.svg",
+   "kind": "tile",
+   "id": "tile-tracking",
+   "theme": "light",
+   "animated": false,
+   "format": "svg",
+   "width": 152,
+   "height": 152,
+   "alt": "No tracking Private by design",
+   "href": "https://pluginstream.pages.dev",
+   "bytes": 12073
   },
   {
    "path": "badges/tile/tile-tv-dark-animated.svg",
@@ -835,6 +1979,19 @@
    "bytes": 59961
   },
   {
+   "path": "banners/pluginstream-android-social-dark-animated.svg",
+   "kind": "banner",
+   "id": "pluginstream-android-social",
+   "theme": "dark",
+   "animated": true,
+   "format": "svg",
+   "width": 1280,
+   "height": 640,
+   "alt": "PluginStream. Extension-based streaming client for Android phones and tablets.",
+   "href": null,
+   "bytes": 61363
+  },
+  {
    "path": "banners/pluginstream-android-social-dark.png",
    "kind": "banner",
    "id": "pluginstream-android-social",
@@ -859,6 +2016,19 @@
    "alt": "PluginStream. Extension-based streaming client for Android phones and tablets.",
    "href": null,
    "bytes": 60855
+  },
+  {
+   "path": "banners/pluginstream-android-social-light-animated.svg",
+   "kind": "banner",
+   "id": "pluginstream-android-social",
+   "theme": "light",
+   "animated": true,
+   "format": "svg",
+   "width": 1280,
+   "height": 640,
+   "alt": "PluginStream. Extension-based streaming client for Android phones and tablets.",
+   "href": null,
+   "bytes": 61363
   },
   {
    "path": "banners/pluginstream-android-social-light.png",
@@ -939,6 +2109,19 @@
    "bytes": 56583
   },
   {
+   "path": "banners/pluginstream-social-dark-animated.svg",
+   "kind": "banner",
+   "id": "pluginstream-social",
+   "theme": "dark",
+   "animated": true,
+   "format": "svg",
+   "width": 1280,
+   "height": 640,
+   "alt": "PluginStream. Open-source, plugin-based streaming for every Android screen.",
+   "href": null,
+   "bytes": 58014
+  },
+  {
    "path": "banners/pluginstream-social-dark.png",
    "kind": "banner",
    "id": "pluginstream-social",
@@ -963,6 +2146,19 @@
    "alt": "PluginStream. Open-source, plugin-based streaming for every Android screen.",
    "href": null,
    "bytes": 57506
+  },
+  {
+   "path": "banners/pluginstream-social-light-animated.svg",
+   "kind": "banner",
+   "id": "pluginstream-social",
+   "theme": "light",
+   "animated": true,
+   "format": "svg",
+   "width": 1280,
+   "height": 640,
+   "alt": "PluginStream. Open-source, plugin-based streaming for every Android screen.",
+   "href": null,
+   "bytes": 58014
   },
   {
    "path": "banners/pluginstream-social-light.png",
@@ -1043,6 +2239,19 @@
    "bytes": 56956
   },
   {
+   "path": "banners/pluginstream-tv-social-dark-animated.svg",
+   "kind": "banner",
+   "id": "pluginstream-tv-social",
+   "theme": "dark",
+   "animated": true,
+   "format": "svg",
+   "width": 1280,
+   "height": 640,
+   "alt": "PluginStream TV. Extension-based streaming client built for the big screen.",
+   "href": null,
+   "bytes": 58354
+  },
+  {
    "path": "banners/pluginstream-tv-social-dark.png",
    "kind": "banner",
    "id": "pluginstream-tv-social",
@@ -1067,6 +2276,19 @@
    "alt": "PluginStream TV. Extension-based streaming client built for the big screen.",
    "href": null,
    "bytes": 57846
+  },
+  {
+   "path": "banners/pluginstream-tv-social-light-animated.svg",
+   "kind": "banner",
+   "id": "pluginstream-tv-social",
+   "theme": "light",
+   "animated": true,
+   "format": "svg",
+   "width": 1280,
+   "height": 640,
+   "alt": "PluginStream TV. Extension-based streaming client built for the big screen.",
+   "href": null,
+   "bytes": 58354
   },
   {
    "path": "banners/pluginstream-tv-social-light.png",
@@ -1108,6 +2330,19 @@
    "bytes": 9470
   },
   {
+   "path": "icons/bolt-animated.svg",
+   "kind": "icon",
+   "id": "bolt",
+   "theme": null,
+   "animated": true,
+   "format": "svg",
+   "width": 432,
+   "height": 432,
+   "alt": "PluginStream launcher icon: Bolt",
+   "href": null,
+   "bytes": 609
+  },
+  {
    "path": "icons/bolt.svg",
    "kind": "icon",
    "id": "bolt",
@@ -1132,6 +2367,19 @@
    "alt": "PluginStream launcher icon: Bolt Nightly",
    "href": null,
    "bytes": 13848
+  },
+  {
+   "path": "icons/bolt_nightly-animated.svg",
+   "kind": "icon",
+   "id": "bolt_nightly",
+   "theme": null,
+   "animated": true,
+   "format": "svg",
+   "width": 432,
+   "height": 432,
+   "alt": "PluginStream launcher icon: Bolt Nightly",
+   "href": null,
+   "bytes": 3597
   },
   {
    "path": "icons/bolt_nightly.svg",
@@ -1160,6 +2408,19 @@
    "bytes": 16326
   },
   {
+   "path": "icons/expressive_amoled-animated.svg",
+   "kind": "icon",
+   "id": "expressive_amoled",
+   "theme": null,
+   "animated": true,
+   "format": "svg",
+   "width": 432,
+   "height": 432,
+   "alt": "PluginStream launcher icon: Night Cookie",
+   "href": null,
+   "bytes": 10208
+  },
+  {
    "path": "icons/expressive_amoled.svg",
    "kind": "icon",
    "id": "expressive_amoled",
@@ -1184,6 +2445,19 @@
    "alt": "PluginStream launcher icon: Night Cookie Nightly",
    "href": null,
    "bytes": 19489
+  },
+  {
+   "path": "icons/expressive_amoled_nightly-animated.svg",
+   "kind": "icon",
+   "id": "expressive_amoled_nightly",
+   "theme": null,
+   "animated": true,
+   "format": "svg",
+   "width": 432,
+   "height": 432,
+   "alt": "PluginStream launcher icon: Night Cookie Nightly",
+   "href": null,
+   "bytes": 13345
   },
   {
    "path": "icons/expressive_amoled_nightly.svg",
@@ -1212,6 +2486,19 @@
    "bytes": 15192
   },
   {
+   "path": "icons/expressive_oval-animated.svg",
+   "kind": "icon",
+   "id": "expressive_oval",
+   "theme": null,
+   "animated": true,
+   "format": "svg",
+   "width": 432,
+   "height": 432,
+   "alt": "PluginStream launcher icon: Oval",
+   "href": null,
+   "bytes": 10326
+  },
+  {
    "path": "icons/expressive_oval.svg",
    "kind": "icon",
    "id": "expressive_oval",
@@ -1236,6 +2523,19 @@
    "alt": "PluginStream launcher icon: Oval Nightly",
    "href": null,
    "bytes": 18308
+  },
+  {
+   "path": "icons/expressive_oval_nightly-animated.svg",
+   "kind": "icon",
+   "id": "expressive_oval_nightly",
+   "theme": null,
+   "animated": true,
+   "format": "svg",
+   "width": 432,
+   "height": 432,
+   "alt": "PluginStream launcher icon: Oval Nightly",
+   "href": null,
+   "bytes": 13338
   },
   {
    "path": "icons/expressive_oval_nightly.svg",
@@ -1264,6 +2564,19 @@
    "bytes": 15807
   },
   {
+   "path": "icons/expressive_pillshape-animated.svg",
+   "kind": "icon",
+   "id": "expressive_pillshape",
+   "theme": null,
+   "animated": true,
+   "format": "svg",
+   "width": 432,
+   "height": 432,
+   "alt": "PluginStream launcher icon: Pill",
+   "href": null,
+   "bytes": 7609
+  },
+  {
    "path": "icons/expressive_pillshape.svg",
    "kind": "icon",
    "id": "expressive_pillshape",
@@ -1288,6 +2601,19 @@
    "alt": "PluginStream launcher icon: Pill Nightly",
    "href": null,
    "bytes": 19335
+  },
+  {
+   "path": "icons/expressive_pillshape_nightly-animated.svg",
+   "kind": "icon",
+   "id": "expressive_pillshape_nightly",
+   "theme": null,
+   "animated": true,
+   "format": "svg",
+   "width": 432,
+   "height": 432,
+   "alt": "PluginStream launcher icon: Pill Nightly",
+   "href": null,
+   "bytes": 10749
   },
   {
    "path": "icons/expressive_pillshape_nightly.svg",
@@ -1316,6 +2642,19 @@
    "bytes": 13981
   },
   {
+   "path": "icons/expressive_play-animated.svg",
+   "kind": "icon",
+   "id": "expressive_play",
+   "theme": null,
+   "animated": true,
+   "format": "svg",
+   "width": 432,
+   "height": 432,
+   "alt": "PluginStream launcher icon: Sunny Play",
+   "href": null,
+   "bytes": 3397
+  },
+  {
    "path": "icons/expressive_play.svg",
    "kind": "icon",
    "id": "expressive_play",
@@ -1340,6 +2679,19 @@
    "alt": "PluginStream launcher icon: Sunny Play Nightly",
    "href": null,
    "bytes": 17257
+  },
+  {
+   "path": "icons/expressive_play_nightly-animated.svg",
+   "kind": "icon",
+   "id": "expressive_play_nightly",
+   "theme": null,
+   "animated": true,
+   "format": "svg",
+   "width": 432,
+   "height": 432,
+   "alt": "PluginStream launcher icon: Sunny Play Nightly",
+   "href": null,
+   "bytes": 6622
   },
   {
    "path": "icons/expressive_play_nightly.svg",
@@ -1368,6 +2720,19 @@
    "bytes": 16951
   },
   {
+   "path": "icons/expressive_scallop-animated.svg",
+   "kind": "icon",
+   "id": "expressive_scallop",
+   "theme": null,
+   "animated": true,
+   "format": "svg",
+   "width": 432,
+   "height": 432,
+   "alt": "PluginStream launcher icon: Scallop",
+   "href": null,
+   "bytes": 10159
+  },
+  {
    "path": "icons/expressive_scallop.svg",
    "kind": "icon",
    "id": "expressive_scallop",
@@ -1392,6 +2757,19 @@
    "alt": "PluginStream launcher icon: Scallop Nightly",
    "href": null,
    "bytes": 20250
+  },
+  {
+   "path": "icons/expressive_scallop_nightly-animated.svg",
+   "kind": "icon",
+   "id": "expressive_scallop_nightly",
+   "theme": null,
+   "animated": true,
+   "format": "svg",
+   "width": 432,
+   "height": 432,
+   "alt": "PluginStream launcher icon: Scallop Nightly",
+   "href": null,
+   "bytes": 13150
   },
   {
    "path": "icons/expressive_scallop_nightly.svg",
@@ -1420,6 +2798,19 @@
    "bytes": 16201
   },
   {
+   "path": "icons/expressive_sunset-animated.svg",
+   "kind": "icon",
+   "id": "expressive_sunset",
+   "theme": null,
+   "animated": true,
+   "format": "svg",
+   "width": 432,
+   "height": 432,
+   "alt": "PluginStream launcher icon: Sunset Clover",
+   "href": null,
+   "bytes": 10159
+  },
+  {
    "path": "icons/expressive_sunset.svg",
    "kind": "icon",
    "id": "expressive_sunset",
@@ -1444,6 +2835,19 @@
    "alt": "PluginStream launcher icon: Sunset Clover Nightly",
    "href": null,
    "bytes": 19450
+  },
+  {
+   "path": "icons/expressive_sunset_nightly-animated.svg",
+   "kind": "icon",
+   "id": "expressive_sunset_nightly",
+   "theme": null,
+   "animated": true,
+   "format": "svg",
+   "width": 432,
+   "height": 432,
+   "alt": "PluginStream launcher icon: Sunset Clover Nightly",
+   "href": null,
+   "bytes": 13391
   },
   {
    "path": "icons/expressive_sunset_nightly.svg",
@@ -1472,6 +2876,19 @@
    "bytes": 11146
   },
   {
+   "path": "icons/neon_play-animated.svg",
+   "kind": "icon",
+   "id": "neon_play",
+   "theme": null,
+   "animated": true,
+   "format": "svg",
+   "width": 432,
+   "height": 432,
+   "alt": "PluginStream launcher icon: Neon Play",
+   "href": null,
+   "bytes": 903
+  },
+  {
    "path": "icons/neon_play.svg",
    "kind": "icon",
    "id": "neon_play",
@@ -1496,6 +2913,19 @@
    "alt": "PluginStream launcher icon: Neon Play Nightly",
    "href": null,
    "bytes": 16658
+  },
+  {
+   "path": "icons/neon_play_nightly-animated.svg",
+   "kind": "icon",
+   "id": "neon_play_nightly",
+   "theme": null,
+   "animated": true,
+   "format": "svg",
+   "width": 432,
+   "height": 432,
+   "alt": "PluginStream launcher icon: Neon Play Nightly",
+   "href": null,
+   "bytes": 3907
   },
   {
    "path": "icons/neon_play_nightly.svg",
@@ -1524,6 +2954,19 @@
    "bytes": 12354
   },
   {
+   "path": "icons/ps_main-animated.svg",
+   "kind": "icon",
+   "id": "ps_main",
+   "theme": null,
+   "animated": true,
+   "format": "svg",
+   "width": 432,
+   "height": 432,
+   "alt": "PluginStream launcher icon: PS Classic",
+   "href": null,
+   "bytes": 7415
+  },
+  {
    "path": "icons/ps_main.svg",
    "kind": "icon",
    "id": "ps_main",
@@ -1548,6 +2991,19 @@
    "alt": "PluginStream launcher icon: PS Classic Nightly",
    "href": null,
    "bytes": 15344
+  },
+  {
+   "path": "icons/ps_main_nightly-animated.svg",
+   "kind": "icon",
+   "id": "ps_main_nightly",
+   "theme": null,
+   "animated": true,
+   "format": "svg",
+   "width": 432,
+   "height": 432,
+   "alt": "PluginStream launcher icon: PS Classic Nightly",
+   "href": null,
+   "bytes": 10019
   },
   {
    "path": "icons/ps_main_nightly.svg",

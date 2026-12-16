@@ -93,6 +93,8 @@ def main():
                 open(os.path.join(out, f'{b["id"]}-{theme}{"-animated" if anim else ""}.svg'), "w").write(svg); n += 1
             svg = render(b, theme, 1280, 640, False, False)
             open(os.path.join(out, f'{b["id"]}-social-{theme}.svg'), "w").write(svg); n += 1
+            moving = render(b, theme, 1280, 640, False, True)
+            open(os.path.join(out, f'{b["id"]}-social-{theme}-animated.svg'), "w").write(moving); n += 1
             svg_to_png(svg, os.path.join(out, f'{b["id"]}-social-{theme}.png'), 1280, 640); n += 1
     print(f"wrote {n} banner files to {out}")
 

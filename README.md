@@ -30,7 +30,7 @@ Text is outlined into paths, so the files look the same everywhere and need no f
 
 ## Launcher icons
 
-<img alt="All PluginStream launcher icons at a glance" src="PluginStream-icons-sheet.png" width="100%">
+<img alt="All PluginStream launcher icons at a glance" src="https://raw.githubusercontent.com/am-abdulmueed/brand/main/PluginStream-icons-sheet.png" width="100%">
 
 | id | Name | Notes |
 | --- | --- | --- |

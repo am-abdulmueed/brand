@@ -202,6 +202,18 @@ def wrap(w, h, body, label, anim_css=""):
 # ----------------------------------------------------------------------------- style: pill
 def render_pill(b, theme, animated=False):
     P = PALETTE[theme]
+    if b.get("logo"):
+        from pslogos import logo
+        over = b.get("overline", "")
+        W, H = 176, 60
+        art, css, h = logo("betapix", 24, 0, 128, P["onSurface"], 1.5, animated)
+        y = 22 if over else (H - h) / 2
+        art, css, h = logo("betapix", 24, y, 128, P["onSurface"], 1.5, animated)
+        body = f'<rect width="{W}" height="{H}" rx="30" fill="{P["surfaceContainerHigh"]}"/>' + art
+        if over:
+            od, _ = text_outline(over, 12.5, (W - text_width(over, 12.5, wght=600)) / 2, 17, wght=600)
+            body += f'<path fill="{P["onSurfaceVariant"]}" d="{od}"/>'
+        return wrap(W, H, body, f"{over} BetaPix".strip(), css)
     H, pad_l, shape_d, gap, pad_r = 60, 8, 44, 12, 26
     cat = b.get("category", "download")
     over, label = b["overline"], b["label"]
@@ -238,6 +250,17 @@ def render_pill(b, theme, animated=False):
 # ----------------------------------------------------------------------------- style: split (button group)
 def render_split(b, theme, animated=False):
     P = PALETTE[theme]
+    if b.get("logo"):
+        from pslogos import logo
+        key, H = b["key"], 32
+        lw = math.ceil(text_width(key, 13.5, wght=600)) + 26
+        W = lw + 3 + 108
+        kd, _ = text_outline(key, 13.5, 14, 21, wght=600)
+        art, css, h = logo("betapix", lw + 15, 6.5, 84, P["onSurface"], 1.6, animated)
+        body = (f'<path fill="{P["primary"]}" d="M16 0H{lw-5}Q{lw} 0 {lw} 5V27Q{lw} 32 {lw-5} 32H16A16 16 0 0 1 16 0Z"/>'
+                f'<path fill="{P["surfaceContainerHighest"]}" d="M{lw+8} 0H{W-16}A16 16 0 0 1 {W-16} 32H{lw+8}Q{lw+3} 32 {lw+3} 27V5Q{lw+3} 0 {lw+8} 0Z"/>'
+                f'<path fill="{P["onPrimary"]}" d="{kd}"/>' + art)
+        return wrap(W, H, body, f"{key} BetaPix", css)
     H, gap, outer, inner = 32, 3, 16, 5
     key, val = b["key"], b["value"]
     kw_ = text_width(key, 13.5, wght=600)
@@ -253,15 +276,26 @@ def render_split(b, theme, animated=False):
         return (f'<path fill="{fill}" d="M{x+rl} 0H{x+w-rr}A{rr} {rr} 0 0 1 {x+w} {rr}V{H-rr}A{rr} {rr} 0 0 1 {x+w-rr} {H}'
                 f'H{x+rl}A{rl} {rl} 0 0 1 {x} {H-rl}V{rl}A{rl} {rl} 0 0 1 {x+rl} 0Z"/>')
     body = seg(0, lw, outer, inner, kfill) + seg(lw + gap, rw, inner, outer, vfill)
-    body += icon_svg(b["icon"], 10 + icon_sz / 2, H / 2, icon_sz, kon)
+    body += '<g class="i">' + icon_svg(b["icon"], 10 + icon_sz / 2, H / 2, icon_sz, kon) + "</g>"
+    css = ""
+    if animated:
+        css = (f".i{{transform-origin:{10 + icon_sz / 2}px {H / 2}px;animation:beat 2.4s ease-in-out infinite}}"
+               "@keyframes beat{0%,100%{transform:scale(1)}12%{transform:scale(1.15)}24%{transform:scale(1)}}")
     kd, _ = text_outline(key, 13.5, 10 + icon_sz + 6, 21, wght=600)
     vd, _ = text_outline(val, 13.5, lw + gap + 12, 21, wght=760)
     body += f'<path fill="{kon}" d="{kd}"/><path fill="{von}" d="{vd}"/>'
-    return wrap(W, H, body, f"{key}: {val}")
+    return wrap(W, H, body, f"{key}: {val}", css)
 
 # ----------------------------------------------------------------------------- style: tile
 def render_tile(b, theme, animated=False):
     P = PALETTE[theme]
+    if b.get("logo"):
+        from pslogos import logo
+        name = b["logo"]
+        _, _, h = logo(name, 0, 0, 128, P["onSurface"], 1.8, False)
+        art, css, h = logo(name, 12, (152 - h) / 2, 128, P["onSurface"], 1.8, animated)
+        body = f'<rect width="152" height="152" rx="36" fill="{P["surfaceContainerHigh"]}"/>' + art
+        return wrap(152, 152, body, b["label"], css)
     W = H = 152
     cat = b.get("category", "project")
     kind = CATEGORY_SHAPE.get(cat, "flower")
@@ -273,6 +307,9 @@ def render_tile(b, theme, animated=False):
     if animated and kind != "heart":
         css = (f".s{{transform-origin:{cx}px {cy}px;animation:spin 24s linear infinite}}"
                "@keyframes spin{to{transform:rotate(360deg)}}")
+    elif animated:
+        css = (f".s{{transform-origin:{cx}px {cy}px;animation:beat 2.4s ease-in-out infinite}}"
+               "@keyframes beat{0%,100%{transform:scale(1)}12%{transform:scale(1.08)}24%{transform:scale(1)}}")
     body = f'<rect width="{W}" height="{H}" rx="36" fill="{P["surfaceContainerHigh"]}"/>'
     body += f'<path class="s" fill="{shape_fill}" d="{shape_path(kind, cx, cy, R)}"/>'
     body += icon_svg(b["icon"], cx, cy, 30 if cat != "brand" else 36, icon_fill)
