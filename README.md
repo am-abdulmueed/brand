@@ -1,17 +1,17 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://am-abdulmueed.github.io/Brand/v1/banners/pluginstream-dark.svg">
-  <img alt="PluginStream. Open-source, plugin-based streaming for every Android screen." src="https://am-abdulmueed.github.io/Brand/v1/banners/pluginstream-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://am-abdulmueed.github.io/brand/v1/banners/pluginstream-dark.svg">
+  <img alt="PluginStream. Open-source, plugin-based streaming for every Android screen." src="https://am-abdulmueed.github.io/brand/v1/banners/pluginstream-light.svg" width="100%">
 </picture>
 
 # PluginStream brand assets
 
 Badges, banners and launcher icon previews for [PluginStream](https://pluginstream.pages.dev), generated from config and served from one place:
-**https://am-abdulmueed.github.io/Brand/v1/**. Browse them all, with copy-ready snippets, in the gallery at **https://am-abdulmueed.github.io/Brand/**.
+**https://am-abdulmueed.github.io/brand/v1/**. Browse them all, with copy-ready snippets, in the gallery at **https://am-abdulmueed.github.io/brand/**.
 
 <p>
-<a href="https://github.com/am-abdulmueed/PluginStream/releases/latest"><picture><source media="(prefers-color-scheme: dark)" srcset="https://am-abdulmueed.github.io/Brand/v1/badges/pill/get-github-dark.svg"><img alt="Get it on GitHub" src="https://am-abdulmueed.github.io/Brand/v1/badges/pill/get-github-light.svg" height="60"></picture></a>
-<a href="https://pluginstream.pages.dev/phone.html"><picture><source media="(prefers-color-scheme: dark)" srcset="https://am-abdulmueed.github.io/Brand/v1/badges/pill/get-phone-dark.svg"><img alt="Download for Android Phone" src="https://am-abdulmueed.github.io/Brand/v1/badges/pill/get-phone-light.svg" height="60"></picture></a>
-<a href="https://pluginstream.pages.dev/tv.html"><picture><source media="(prefers-color-scheme: dark)" srcset="https://am-abdulmueed.github.io/Brand/v1/badges/pill/get-tv-dark.svg"><img alt="Download for Android TV" src="https://am-abdulmueed.github.io/Brand/v1/badges/pill/get-tv-light.svg" height="60"></picture></a>
+<a href="https://github.com/am-abdulmueed/PluginStream/releases/latest"><picture><source media="(prefers-color-scheme: dark)" srcset="https://am-abdulmueed.github.io/brand/v1/badges/pill/get-github-dark.svg"><img alt="Get it on GitHub" src="https://am-abdulmueed.github.io/brand/v1/badges/pill/get-github-light.svg" height="60"></picture></a>
+<a href="https://pluginstream.pages.dev/phone.html"><picture><source media="(prefers-color-scheme: dark)" srcset="https://am-abdulmueed.github.io/brand/v1/badges/pill/get-phone-dark.svg"><img alt="Download for Android Phone" src="https://am-abdulmueed.github.io/brand/v1/badges/pill/get-phone-light.svg" height="60"></picture></a>
+<a href="https://pluginstream.pages.dev/tv.html"><picture><source media="(prefers-color-scheme: dark)" srcset="https://am-abdulmueed.github.io/brand/v1/badges/pill/get-tv-dark.svg"><img alt="Download for Android TV" src="https://am-abdulmueed.github.io/brand/v1/badges/pill/get-tv-light.svg" height="60"></picture></a>
 </p>
 
 | Folder | What | Size |
@@ -66,8 +66,8 @@ Use `<picture>` with `prefers-color-scheme`, so readers with a dark theme get th
 ```html
 <a href="https://github.com/am-abdulmueed/PluginStream/releases/latest">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://am-abdulmueed.github.io/Brand/v1/badges/pill/get-github-dark.svg">
-    <img alt="Get it on GitHub" src="https://am-abdulmueed.github.io/Brand/v1/badges/pill/get-github-light.svg" height="60">
+    <source media="(prefers-color-scheme: dark)" srcset="https://am-abdulmueed.github.io/brand/v1/badges/pill/get-github-dark.svg">
+    <img alt="Get it on GitHub" src="https://am-abdulmueed.github.io/brand/v1/badges/pill/get-github-light.svg" height="60">
   </picture>
 </a>
 ```
@@ -77,8 +77,8 @@ Use `<picture>` with `prefers-color-scheme`, so readers with a dark theme get th
 ```html
 <a href="https://github.com/am-abdulmueed/PluginStream/releases/latest">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://am-abdulmueed.github.io/Brand/v1/badges/split/release-dark.svg">
-    <img alt="Release" src="https://am-abdulmueed.github.io/Brand/v1/badges/split/release-light.svg" height="32">
+    <source media="(prefers-color-scheme: dark)" srcset="https://am-abdulmueed.github.io/brand/v1/badges/split/release-dark.svg">
+    <img alt="Release" src="https://am-abdulmueed.github.io/brand/v1/badges/split/release-light.svg" height="32">
   </picture>
 </a>
 ```
@@ -88,8 +88,8 @@ Use `<picture>` with `prefers-color-scheme`, so readers with a dark theme get th
 ```html
 <a href="https://github.com/am-abdulmueed/PluginStream">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://am-abdulmueed.github.io/Brand/v1/badges/tile/tile-android-dark.svg">
-    <img alt="PluginStream for Android" src="https://am-abdulmueed.github.io/Brand/v1/badges/tile/tile-android-light.svg" width="152">
+    <source media="(prefers-color-scheme: dark)" srcset="https://am-abdulmueed.github.io/brand/v1/badges/tile/tile-android-dark.svg">
+    <img alt="PluginStream for Android" src="https://am-abdulmueed.github.io/brand/v1/badges/tile/tile-android-light.svg" width="152">
   </picture>
 </a>
 ```
@@ -98,8 +98,8 @@ Use `<picture>` with `prefers-color-scheme`, so readers with a dark theme get th
 
 ```html
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://am-abdulmueed.github.io/Brand/v1/banners/pluginstream-android-dark.svg">
-  <img alt="PluginStream for Android" src="https://am-abdulmueed.github.io/Brand/v1/banners/pluginstream-android-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://am-abdulmueed.github.io/brand/v1/banners/pluginstream-android-dark.svg">
+  <img alt="PluginStream for Android" src="https://am-abdulmueed.github.io/brand/v1/banners/pluginstream-android-light.svg" width="100%">
 </picture>
 ```
 
@@ -108,8 +108,8 @@ Use `<picture>` with `prefers-color-scheme`, so readers with a dark theme get th
 ```html
 <a href="https://github.com/am-abdulmueed/PluginStream/stargazers">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://am-abdulmueed.github.io/Brand/v1/stars/stars-pluginstream-dark.svg">
-    <img alt="Star history of PluginStream" src="https://am-abdulmueed.github.io/Brand/v1/stars/stars-pluginstream-light.svg" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://am-abdulmueed.github.io/brand/v1/stars/stars-pluginstream-dark.svg">
+    <img alt="Star history of PluginStream" src="https://am-abdulmueed.github.io/brand/v1/stars/stars-pluginstream-light.svg" width="100%">
   </picture>
 </a>
 ```
@@ -117,7 +117,7 @@ Use `<picture>` with `prefers-color-scheme`, so readers with a dark theme get th
 **Icon preview** (no light/dark versions):
 
 ```html
-<img alt="PluginStream launcher icon" src="https://am-abdulmueed.github.io/Brand/v1/icons/ps_main-512.png" width="96" height="96">
+<img alt="PluginStream launcher icon" src="https://am-abdulmueed.github.io/brand/v1/icons/ps_main-512.png" width="96" height="96">
 ```
 
 The animated files rotate the shape slowly and stand still for readers who turn on reduced motion. Use them for one hero badge at most.

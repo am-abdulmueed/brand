@@ -1,6 +1,6 @@
 name: pages
 
-# Publishes v1/ and the gallery to GitHub Pages (https://am-abdulmueed.github.io/Brand/).
+# Publishes v1/ and the gallery to GitHub Pages (https://am-abdulmueed.github.io/brand/).
 on:
   push:
     branches: [main]

@@ -12,7 +12,7 @@ import xml.etree.ElementTree as ET
 HERE = os.path.dirname(os.path.abspath(__file__))
 V1 = os.path.normpath(os.path.join(HERE, "..", "v1"))
 MANIFEST = os.path.join(V1, "manifest.json")
-BASE_URL = "https://am-abdulmueed.github.io/Brand/v1/"
+BASE_URL = "https://am-abdulmueed.github.io/brand/v1/"
 KINDS = {"badges/pill": "pill", "badges/split": "split", "badges/tile": "tile", "banners": "banner", "icons": "icon",
          "stars": "stars"}
 NAME = re.compile(r"^(?P<id>.+?)(?:-(?P<theme>light|dark))?(?P<animated>-animated)?(?:-(?P<px>\d+))?\.(?P<ext>svg|png)$")
