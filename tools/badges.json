@@ -142,7 +142,7 @@
    "id": "release",
    "icon": "ms:rocket_launch",
    "key": "Release",
-   "value": "v1.0.0",
+   "value": "v5.1.1",
    "href": "https://github.com/am-abdulmueed/PluginStream/releases/latest",
    "animated": true
   },
@@ -150,7 +150,7 @@
    "id": "downloads",
    "icon": "ms:download",
    "key": "Downloads",
-   "value": "10k+",
+   "value": "6.3k+",
    "href": "https://github.com/am-abdulmueed/PluginStream/releases",
    "animated": true
   },
