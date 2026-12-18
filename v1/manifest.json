@@ -845,7 +845,7 @@
    "height": 32,
    "alt": "Downloads: 6.3k+",
    "href": "https://github.com/am-abdulmueed/PluginStream/releases",
-   "bytes": 5629
+   "bytes": 5628
   },
   {
    "path": "badges/split/downloads-dark.svg",
@@ -858,7 +858,7 @@
    "height": 32,
    "alt": "Downloads: 6.3k+",
    "href": "https://github.com/am-abdulmueed/PluginStream/releases",
-   "bytes": 5378
+   "bytes": 5377
   },
   {
    "path": "badges/split/downloads-light-animated.svg",
@@ -871,7 +871,7 @@
    "height": 32,
    "alt": "Downloads: 6.3k+",
    "href": "https://github.com/am-abdulmueed/PluginStream/releases",
-   "bytes": 5629
+   "bytes": 5628
   },
   {
    "path": "badges/split/downloads-light.svg",
@@ -884,7 +884,7 @@
    "height": 32,
    "alt": "Downloads: 6.3k+",
    "href": "https://github.com/am-abdulmueed/PluginStream/releases",
-   "bytes": 5378
+   "bytes": 5377
   },
   {
    "path": "badges/split/instagram-dark-animated.svg",
@@ -1053,7 +1053,7 @@
    "height": 32,
    "alt": "Release: v5.1.1",
    "href": "https://github.com/am-abdulmueed/PluginStream/releases/latest",
-   "bytes": 5397
+   "bytes": 5396
   },
   {
    "path": "badges/split/release-dark.svg",
@@ -1066,7 +1066,7 @@
    "height": 32,
    "alt": "Release: v5.1.1",
    "href": "https://github.com/am-abdulmueed/PluginStream/releases/latest",
-   "bytes": 5146
+   "bytes": 5145
   },
   {
    "path": "badges/split/release-light-animated.svg",
@@ -1079,7 +1079,7 @@
    "height": 32,
    "alt": "Release: v5.1.1",
    "href": "https://github.com/am-abdulmueed/PluginStream/releases/latest",
-   "bytes": 5397
+   "bytes": 5396
   },
   {
    "path": "badges/split/release-light.svg",
@@ -1092,7 +1092,7 @@
    "height": 32,
    "alt": "Release: v5.1.1",
    "href": "https://github.com/am-abdulmueed/PluginStream/releases/latest",
-   "bytes": 5146
+   "bytes": 5145
   },
   {
    "path": "badges/split/signed-dark-animated.svg",
@@ -3869,7 +3869,7 @@
    "height": 460,
    "alt": "Star history: 30 stars as of 2026-12-17",
    "href": "https://github.com/am-abdulmueed/PluginStream/stargazers",
-   "bytes": 66865
+   "bytes": 66864
   },
   {
    "path": "stars/stars-pluginstream-dark.svg",
@@ -3882,7 +3882,7 @@
    "height": 460,
    "alt": "Star history: 30 stars as of 2026-12-17",
    "href": "https://github.com/am-abdulmueed/PluginStream/stargazers",
-   "bytes": 66408
+   "bytes": 66407
   },
   {
    "path": "stars/stars-pluginstream-light-animated.svg",
@@ -3895,7 +3895,7 @@
    "height": 460,
    "alt": "Star history: 30 stars as of 2026-12-17",
    "href": "https://github.com/am-abdulmueed/PluginStream/stargazers",
-   "bytes": 66865
+   "bytes": 66864
   },
   {
    "path": "stars/stars-pluginstream-light.svg",
@@ -3908,7 +3908,7 @@
    "height": 460,
    "alt": "Star history: 30 stars as of 2026-12-17",
    "href": "https://github.com/am-abdulmueed/PluginStream/stargazers",
-   "bytes": 66408
+   "bytes": 66407
   }
  ]
 }
