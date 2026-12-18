@@ -49,7 +49,8 @@ def build():
         i, alt = icon_id(m), f"PluginStream icon: {m['Name']}"
         src = open(os.path.join(ROOT, "svg", m["Source"]), encoding="utf-8").read()
         svg = re.sub(r"<title>.*?</title>", f"<title>{alt}</title>", src, 1)
-        open(os.path.join(OUT, f"{i}.svg"), "w", encoding="utf-8", newline="\n").write(svg)
+        static = svg.replace("<svg ", f'<svg role="img" aria-label="{alt}" ', 1)
+        open(os.path.join(OUT, f"{i}.svg"), "w", encoding="utf-8", newline="\n").write(static)
         open(os.path.join(OUT, f"{i}-animated.svg"), "w", encoding="utf-8", newline="\n").write(animate(svg, alt))
         shutil.copyfile(os.path.join(ROOT, "previews", f"{m['Id']}.png"), os.path.join(OUT, f"{i}-512.png"))
     print(len(meta()), "icon pack icons ->", OUT)
