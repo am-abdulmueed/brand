@@ -8,6 +8,7 @@ The output has no timestamps, so it only changes when the assets do.
 """
 import json, os, re, struct
 import xml.etree.ElementTree as ET
+from pack_icons import ids as pack_ids
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 V1 = os.path.normpath(os.path.join(HERE, "..", "v1"))
@@ -45,6 +46,7 @@ def asset_files():
 
 def build():
     links = hrefs()
+    packs = pack_ids()
     assets = []
     for folder, name in asset_files():
         m = NAME.match(name)
@@ -69,6 +71,8 @@ def build():
             "href": links.get(m["id"]),
             "bytes": os.path.getsize(path),
         })
+        if KINDS[folder] == "icon" and m["id"] in packs:
+            assets[-1]["pack"] = "iconpack"
     return {"version": 1, "base": BASE_URL, "assets": assets}
 
 def render():

@@ -3,8 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>PluginStream Brand Kit</title>
-<meta name="description" content="Badges, banners and icon previews for PluginStream, with copy-ready snippets.">
+<title>PluginStream Brand Kit &amp; Icon Pack</title>
+<meta name="description" content="Badges, banners, launcher icon previews and 20 original launcher icons for PluginStream, with copy-ready snippets.">
+<link rel="icon" href="previews/828389.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Google+Sans+Flex:opsz,wght,ROND@6..144,100..1000,0..100&family=Roboto+Mono:wght@400;500&display=swap">
@@ -111,8 +112,15 @@ section{display:flex;flex-direction:column;gap:16px;scroll-margin-top:16px}
 .panel .social a{color:inherit}
 .bar{display:flex;gap:10px;flex-wrap:wrap}
 
-.icons .cell{justify-content:center}
-.icons .cell img{width:96px;height:96px}
+.igrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:12px}
+.icard{background:var(--container);border-radius:28px;padding:16px;display:flex;flex-direction:column;gap:10px;align-items:center;text-align:center;min-width:0}
+.icard img{width:128px;height:128px;border-radius:28%;display:block;transition:border-radius .2s}
+.icons.circle .icard img{border-radius:50%}.icons.square .icard img{border-radius:0}
+.icard b{display:block;font-weight:700}.icard small{display:block;color:var(--muted);font-size:13px;line-height:1.35}
+.icard .links{display:flex;gap:6px;flex-wrap:wrap;justify-content:center;align-items:center;font-size:13px}
+.icons h3{margin:22px 0 10px;font-size:20px}
+.isearch{flex:1;min-width:180px;border:0;border-radius:999px;padding:10px 18px;background:var(--container);color:var(--text);font:inherit}
+.isearch:focus-visible{outline:3px solid var(--primary);outline-offset:2px}
 
 .snippet{background:var(--code-bg);color:var(--code-text);border-radius:24px;padding:16px 20px}
 .snippet pre{margin:0;overflow-x:auto;font:400 12.5px/1.6 var(--mono);white-space:pre}
@@ -144,7 +152,7 @@ section{display:flex;flex-direction:column;gap:16px;scroll-margin-top:16px}
   <header>
     <div>
       <div class="eyebrow">PluginStream · Material 3 Expressive</div>
-      <h1>PluginStream Brand Kit</h1>
+      <h1>PluginStream Brand Kit &amp; Icon Pack</h1>
       <p class="lede">One badge and banner system for PluginStream on phone and TV, the website and the extensions. Colours come from PluginStream cyan, text is outlined Google Sans Flex, and every badge has a light and a dark file.</p>
       <p class="facts" id="facts">Loading the manifest…</p>
     </div>
@@ -172,11 +180,13 @@ section{display:flex;flex-direction:column;gap:16px;scroll-margin-top:16px}
   <div id="kinds" class="wrap" style="padding:0;gap:inherit"></div>
 
   <p class="muted">Generated from <a href="https://github.com/am-abdulmueed/brand">am-abdulmueed/brand</a>. Index: <a href="v1/manifest.json">v1/manifest.json</a>. Code GPL-3.0, artwork CC BY-SA 4.0; third-party logos are trademarks of their owners.</p>
+  <p class="muted" style="text-align:center;font-weight:700">© <span id="year"></span> <span id="credit" role="button" tabindex="0" title="Click to copy" style="cursor:pointer">Designed by Abdul Mueed</span> · <a href="https://am-abdulmueed.github.io">am-abdulmueed.github.io</a></p>
 </div>
+
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
 <script>
-const BASE = "https://am-abdulmueed.github.io/brand/v1/";
+const BASE = location.protocol.startsWith("http") ? new URL("v1/", location.href).href : "https://am-abdulmueed.github.io/brand/v1/";
 const KINDS = {
   pill:   {eyebrow: "Format 1 · 60px", title: "Pill buttons", animate: true, height: 60,
            text: "For download links and calls to action. Tonal by default. Patreon uses the filled style so it stands apart from the downloads."},
@@ -186,8 +196,8 @@ const KINDS = {
            text: "For the GitHub profile and the website. Use them as a grid of links to the app, the TV build, the extensions and the community."},
   banner: {eyebrow: "Format 4 · 1280 × 420", title: "Banners", animate: true,
            text: "README headers for each repo. The shapes on the right carry the features. The 1280 × 640 PNGs are for GitHub's social preview: upload them under Settings → General → Social preview."},
-  icon:   {eyebrow: "Format 5 · Adaptive icon", title: "App icon previews",
-           text: "Previews of the PluginStream launcher icons (PS Classic, Neon Play, Bolt and the Expressive set), each with a Nightly version. The SVG is the full 108dp canvas; the 512px PNG is masked to a squircle, as a launcher shows it."},
+  icon:   {eyebrow: "Format 5 · Icons", title: "Icon Pack and launcher icons", animate: true,
+           text: "The 20 PluginStream Icon Pack icons plus the Brand launcher icons, every one as a static and an animated SVG and a 512px PNG. Pick a mask to see them as a launcher would, and switch Animated on for the live versions."},
   stars:  {eyebrow: "Format 6 · 960 × 460", title: "Star history", animate: true,
            text: "Star history for PluginStream, rebuilt daily from the GitHub stargazers API. The animated files draw the line in once."},
 };
@@ -228,8 +238,8 @@ function group(assets) {
   for (const a of assets) {
     let id = a.id, kind = a.kind, variant = a.animated ? "anim" : "static";
     if (kind === "banner" && id.endsWith("-social")) { id = id.slice(0, -7); variant = "social-" + a.format; }
-    if (kind === "icon") variant = a.format;
-    const g = (out[kind] ??= {})[id] ??= {id, kind, alt: a.alt, href: a.href, width: a.width, height: a.height, files: {}};
+    if (kind === "icon") variant = a.animated ? "anim" : a.format;
+    const g = (out[kind] ??= {})[id] ??= {id, kind, alt: a.alt, href: a.href, width: a.width, height: a.height, files: {}, pack: a.pack};
     (g.files[variant] ??= {})[a.theme || "any"] = a;
     if (variant === "static" || variant === "svg") Object.assign(g, {alt: a.alt, width: a.width, height: a.height});
   }
@@ -312,21 +322,57 @@ function tabbed(kind, items) {
   return s;
 }
 
+let NOTES = {};
 function icons(items) {
-  const {s} = section("icon", items.length);
+  const {s, anim} = section("icon", items.length);
   s.classList.add("icons");
-  s.appendChild(el("div", "cols", "<span>github.com · light</span><span>github.com · dark</span><span></span>"));
-  const rows = el("div", "rows");
-  for (const g of items) {
-    const png = g.files.png.any, svg = g.files.svg.any;
-    const row = el("div", "row");
-    for (const t of ["l", "d"]) row.appendChild(el("div", "cell " + t, `<img src="v1/${png.path}" width="96" height="96" alt="${esc(g.alt)}" loading="lazy">`));
-    const meta = el("div", "meta", `<div><b>${esc(g.id)}</b><small><a href="v1/${svg.path}">SVG</a> · <a href="v1/${png.path}">512px PNG</a></small></div>`);
-    meta.appendChild(copyButton("Copy", `<img alt="${esc(g.alt)}" src="${BASE}${png.path}" width="96" height="96">`, g.id));
-    row.appendChild(meta);
-    rows.appendChild(row);
+  const bar = el("div", "bar");
+  const search = el("input", "isearch");
+  search.type = "search"; search.placeholder = "Search icons"; search.setAttribute("aria-label", "Search icons");
+  const tabs = el("div", "tabs");
+  for (const [m, label] of [["squircle", "Squircle"], ["circle", "Circle"], ["square", "Square"]]) {
+    const b = el("button", null, label); b.type = "button"; b.setAttribute("aria-selected", m === "squircle");
+    b.onclick = () => { s.classList.remove("circle", "square"); if (m !== "squircle") s.classList.add(m);
+      tabs.querySelectorAll("button").forEach(x => x.setAttribute("aria-selected", x === b)); };
+    tabs.appendChild(b);
   }
-  s.appendChild(rows);
+  bar.append(search, tabs);
+  s.appendChild(bar);
+  const cards = [];
+  const nameOf = g => (g.alt || g.id).split(": ").pop();
+  const addGroup = (title, list) => {
+    if (!list.length) return;
+    s.appendChild(el("h3", null, `${title} · ${list.length}`));
+    const grid = el("div", "igrid");
+    for (const g of list) {
+      const name = nameOf(g), f = g.files;
+      const card = el("div", "icard");
+      const img = el("img"); img.width = img.height = 128; img.alt = g.alt; img.loading = "lazy";
+      const svgA = el("a"), pngA = el("a", null, "512px PNG"), cp = el("button", "copy", "Copy");
+      cp.type = "button";
+      const links = el("div", "links");
+      links.append(svgA, pngA, cp);
+      const note = NOTES[name];
+      card.append(img, el("div", null, `<b>${esc(name)}</b><small>${esc(note || g.id)}</small>`), links);
+      card._draw = () => {
+        const live = anim.checked, svg = live ? f.anim.any : f.svg.any;
+        img.src = "v1/" + svg.path;
+        svgA.href = "v1/" + svg.path; svgA.textContent = live ? "Animated SVG" : "SVG"; svgA.download = "";
+        pngA.href = "v1/" + f.png.any.path; pngA.download = "";
+        cp.onclick = async () => { const t = `<img alt="${esc(g.alt)}" src="${BASE}${svg.path}" width="96" height="96">`;
+          try { await navigator.clipboard.writeText(t); toast("Copied " + name); } catch (e) { window.prompt("Copy this snippet", t); } };
+      };
+      card._q = (name + " " + g.id).toLowerCase();
+      cards.push(card); grid.appendChild(card);
+    }
+    s.appendChild(grid);
+  };
+  anim.checked = true;
+  anim.addEventListener("change", () => cards.forEach(c => c._draw()));
+  search.oninput = () => { const q = search.value.trim().toLowerCase(); cards.forEach(c => c.hidden = !c._q.includes(q)); };
+  addGroup("PluginStream Icon Pack", items.filter(g => g.pack === "iconpack"));
+  addGroup("Launcher icons", items.filter(g => g.pack !== "iconpack"));
+  cards.forEach(c => c._draw());
   return s;
 }
 
@@ -338,6 +384,7 @@ async function main() {
     document.getElementById("facts").textContent = "Couldn't load v1/manifest.json. Serve this page over HTTP next to the v1/ folder.";
     return;
   }
+  try { NOTES = await (await fetch("notes.json")).json(); } catch (e) {}
   const g = group(m.assets);
   const bytes = m.assets.reduce((n, a) => n + a.bytes, 0);
   document.getElementById("facts").innerHTML =
@@ -369,6 +416,16 @@ async function main() {
   };
   apply();
 })();
+
+document.getElementById("year").textContent = new Date().getFullYear();
+
+const credit = document.getElementById("credit");
+const copyCredit = async () => {
+  try { await navigator.clipboard.writeText(credit.textContent); toast("Copied credit"); }
+  catch (e) { window.prompt("Copy this", credit.textContent); }
+};
+credit.onclick = copyCredit;
+credit.onkeydown = e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); copyCredit(); } };
 
 main();
 </script>

@@ -4,7 +4,7 @@ name: pages
 on:
   push:
     branches: [main]
-    paths: ["v1/**", "site/**", ".github/workflows/pages.yml"]
+    paths: ["v1/**", "index.html", "notes.json", "previews/**", ".github/workflows/pages.yml"]
   workflow_dispatch:
   repository_dispatch:
     types: [pluginstream-release]
@@ -30,7 +30,8 @@ jobs:
         run: |
           mkdir -p _site
           cp -R v1 _site/v1
-          cp site/index.html _site/index.html
+          cp index.html notes.json _site/
+          cp -R previews _site/previews
           touch _site/.nojekyll
           find _site -maxdepth 2 | sort | head -20
 
