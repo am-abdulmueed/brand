@@ -4,7 +4,7 @@
 
 **20 original launcher icons for [PluginStream](https://pluginstream.pages.dev). Modern, minimal, and free to use.**
 
-<img src="PluginStream-IconPack-sheet.png" alt="All PluginStream icons" width="100%">
+<img src="PluginStream-icons-sheet.png" alt="All PluginStream icons" width="100%">
 
 </div>
 
