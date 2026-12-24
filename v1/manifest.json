@@ -843,9 +843,9 @@
    "format": "svg",
    "width": 187,
    "height": 32,
-   "alt": "Downloads: 6.4k+",
+   "alt": "Downloads: 6.5k+",
    "href": "https://github.com/am-abdulmueed/PluginStream/releases",
-   "bytes": 5377
+   "bytes": 5535
   },
   {
    "path": "badges/split/downloads-dark.svg",
@@ -856,9 +856,9 @@
    "format": "svg",
    "width": 187,
    "height": 32,
-   "alt": "Downloads: 6.4k+",
+   "alt": "Downloads: 6.5k+",
    "href": "https://github.com/am-abdulmueed/PluginStream/releases",
-   "bytes": 5126
+   "bytes": 5284
   },
   {
    "path": "badges/split/downloads-light-animated.svg",
@@ -869,9 +869,9 @@
    "format": "svg",
    "width": 187,
    "height": 32,
-   "alt": "Downloads: 6.4k+",
+   "alt": "Downloads: 6.5k+",
    "href": "https://github.com/am-abdulmueed/PluginStream/releases",
-   "bytes": 5377
+   "bytes": 5535
   },
   {
    "path": "badges/split/downloads-light.svg",
@@ -882,9 +882,9 @@
    "format": "svg",
    "width": 187,
    "height": 32,
-   "alt": "Downloads: 6.4k+",
+   "alt": "Downloads: 6.5k+",
    "href": "https://github.com/am-abdulmueed/PluginStream/releases",
-   "bytes": 5126
+   "bytes": 5284
   },
   {
    "path": "badges/split/instagram-dark-animated.svg",
@@ -1049,11 +1049,11 @@
    "theme": "dark",
    "animated": true,
    "format": "svg",
-   "width": 161,
+   "width": 165,
    "height": 32,
-   "alt": "Release: v5.1.1",
+   "alt": "Release: v5.1.2",
    "href": "https://github.com/am-abdulmueed/PluginStream/releases/latest",
-   "bytes": 5396
+   "bytes": 5549
   },
   {
    "path": "badges/split/release-dark.svg",
@@ -1062,11 +1062,11 @@
    "theme": "dark",
    "animated": false,
    "format": "svg",
-   "width": 161,
+   "width": 165,
    "height": 32,
-   "alt": "Release: v5.1.1",
+   "alt": "Release: v5.1.2",
    "href": "https://github.com/am-abdulmueed/PluginStream/releases/latest",
-   "bytes": 5145
+   "bytes": 5298
   },
   {
    "path": "badges/split/release-light-animated.svg",
@@ -1075,11 +1075,11 @@
    "theme": "light",
    "animated": true,
    "format": "svg",
-   "width": 161,
+   "width": 165,
    "height": 32,
-   "alt": "Release: v5.1.1",
+   "alt": "Release: v5.1.2",
    "href": "https://github.com/am-abdulmueed/PluginStream/releases/latest",
-   "bytes": 5396
+   "bytes": 5549
   },
   {
    "path": "badges/split/release-light.svg",
@@ -1088,11 +1088,11 @@
    "theme": "light",
    "animated": false,
    "format": "svg",
-   "width": 161,
+   "width": 165,
    "height": 32,
-   "alt": "Release: v5.1.1",
+   "alt": "Release: v5.1.2",
    "href": "https://github.com/am-abdulmueed/PluginStream/releases/latest",
-   "bytes": 5145
+   "bytes": 5298
   },
   {
    "path": "badges/split/signed-dark-animated.svg",
