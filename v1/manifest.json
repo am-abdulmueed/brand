@@ -841,11 +841,11 @@
    "theme": "dark",
    "animated": true,
    "format": "svg",
-   "width": 187,
+   "width": 188,
    "height": 32,
-   "alt": "Downloads: 6.5k+",
+   "alt": "Downloads: 6.6k+",
    "href": "https://github.com/am-abdulmueed/PluginStream/releases",
-   "bytes": 5535
+   "bytes": 5449
   },
   {
    "path": "badges/split/downloads-dark.svg",
@@ -854,11 +854,11 @@
    "theme": "dark",
    "animated": false,
    "format": "svg",
-   "width": 187,
+   "width": 188,
    "height": 32,
-   "alt": "Downloads: 6.5k+",
+   "alt": "Downloads: 6.6k+",
    "href": "https://github.com/am-abdulmueed/PluginStream/releases",
-   "bytes": 5284
+   "bytes": 5198
   },
   {
    "path": "badges/split/downloads-light-animated.svg",
@@ -867,11 +867,11 @@
    "theme": "light",
    "animated": true,
    "format": "svg",
-   "width": 187,
+   "width": 188,
    "height": 32,
-   "alt": "Downloads: 6.5k+",
+   "alt": "Downloads: 6.6k+",
    "href": "https://github.com/am-abdulmueed/PluginStream/releases",
-   "bytes": 5535
+   "bytes": 5449
   },
   {
    "path": "badges/split/downloads-light.svg",
@@ -880,11 +880,11 @@
    "theme": "light",
    "animated": false,
    "format": "svg",
-   "width": 187,
+   "width": 188,
    "height": 32,
-   "alt": "Downloads: 6.5k+",
+   "alt": "Downloads: 6.6k+",
    "href": "https://github.com/am-abdulmueed/PluginStream/releases",
-   "bytes": 5284
+   "bytes": 5198
   },
   {
    "path": "badges/split/instagram-dark-animated.svg",
